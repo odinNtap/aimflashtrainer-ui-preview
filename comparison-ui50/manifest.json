@@ -1492,9 +1492,9 @@
       "label": "CS2 · параметры флешки",
       "game": "cs2",
       "reference": {
-        "url": "../comparison-ui49/../comparison-ui48/images/cs2-flash-task-reference.jpg",
-        "sha256": "bf28d76bd5d9d99fdb187f10f37811ea163001c222c4ac911d3db5110859968d",
-        "source": "build/tests/ui-alignment-48/reference-cs2-flash-task.jpg"
+        "url": "images/cs2-flash-task-reference.png",
+        "sha256": "0f98f7e982b27e1b4d05990075dd25a4dae9b2ac281bc6562cf3dea196242ca9",
+        "source": "build/tests/ui-alignment-50/reference-cs2-task.png"
       },
       "native": {
         "url": "images/cs2-flash-task-native.png",
@@ -1510,9 +1510,9 @@
       "label": "CS2 · анимированный 2D-предпросмотр",
       "game": "cs2",
       "reference": {
-        "url": "../comparison-ui49/../comparison-ui48/images/cs2-flash-preview-reference.jpg",
-        "sha256": "21c9e75d307f9539b55b8e8c159d6a98bf68716be2ae58b93a87d6bd310d962e",
-        "source": "build/tests/ui-alignment-48/reference-cs2-flash-preview.jpg"
+        "url": "images/cs2-flash-preview-reference.png",
+        "sha256": "9d56121f66d9878d5b45da34deb65f7258e028fc78adc36ca5c100aaebed7091",
+        "source": "build/tests/ui-alignment-50/reference-cs2-preview.png"
       },
       "native": {
         "url": "images/cs2-flash-preview-native.png",
