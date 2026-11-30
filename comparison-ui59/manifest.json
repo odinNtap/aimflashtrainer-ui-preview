@@ -1,0 +1,1582 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "scope": "Private UI fixtures. Fresh and retained evidence explicitly separated; account data differs.",
+  "receipts": [
+    "build/tests/cf003b4dc6ea4c028b001f62507ea898/result.json",
+    "build/tests/412bf28e6bd142bfb8da1364428ff498/result.json",
+    "build/tests/9fa1d8ccd44e468db8a4ac17be6abd83/result.json",
+    "build/tests/65f616faa7e545e59b6f8238afaf966b/result.json",
+    "build/tests/70fe6e96c786436f96d0f3cbb0fdb82a/result.json",
+    "build/tests/a94a40aa5194469fb82b7e04d783f267/result.json",
+    "build/tests/34d6ba982b6e4333906367daf4a20938/result.json",
+    "build/tests/88b44efa54284baea99a939f415d202a/result.json",
+    "build/tests/3da934b16dc34325b602cc17497cbfc9/result.json",
+    "build/tests/dd58907594ae4123bc6cb73d576a1110/result.json",
+    "build/tests/b101710ff35340629f4212510392ae87/result.json"
+  ],
+  "states": [
+    {
+      "id": "home",
+      "label": "Главная Все режимы, продолжение и задания",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/home-reference.jpg",
+        "sha256": "1ff0c00712e77af21ee9c7b8c945b634ef5a67fd992f7f376635ea372bd05239",
+        "source": "build/tests/ui-alignment-48/reference-home.jpg"
+      },
+      "native": {
+        "url": "images/home-native.png",
+        "sha256": "54672d336f913d4f3e81c32228486f2dd58a76a09042b05fc81d464f1b356a5f",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-home.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "choice",
+      "label": "Выбор игры Полноэкранный первый вход",
+      "game": "valorant",
+      "reference": {
+        "url": "images/choice-reference.png",
+        "sha256": "2a09be8dc98ee2e123fbda52ef51c4bca713a79fa2a384d295325d77d7366799",
+        "source": "build/tests/ui-alignment-59/reference-choice.png"
+      },
+      "native": {
+        "url": "images/choice-native.png",
+        "sha256": "26a5fbdb2f6f656bb1703bc3f9a8cf19fe75000c2e96ee95ef5edc2529494d02",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/game-choice.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "loader",
+      "label": "Загрузка Логотип и заполняемая шкала",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/loader-reference.jpg",
+        "sha256": "410a56b12a39c8999062421d9a9d28dcbf8bb13484f1df96fd7801b77812e257",
+        "source": "build/tests/ui-alignment-48/reference-loader.jpg"
+      },
+      "native": {
+        "url": "images/loader-native.png",
+        "sha256": "a26840f14384ca65c827a20883e479e601a7e9893616b131723168ae8d7b8e2c",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-loader.png"
+      },
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта.",
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898"
+    },
+    {
+      "id": "aim",
+      "label": "Aim-тренировки Каталог, навыки, поиск, избранное",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/aim-reference.jpg",
+        "sha256": "7ebb885abf33d178ccd05934834a98a0bf607f643cad4ae4ce319b5e587fefad",
+        "source": "build/tests/ui-alignment-48/reference-aim.jpg"
+      },
+      "native": {
+        "url": "images/aim-native.png",
+        "sha256": "79a91f735c23cb84b9ede594cecffd4a4a805f2512b4a7fe1c8a4cb31917ea21",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-aim.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "flash",
+      "label": "Флешки VALORANT Способности и выбор набора",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/flash-reference.jpg",
+        "sha256": "aaf6b30d51453f33dfa796521a90a170db547d56c3e3f897b27239882b8dc1c6",
+        "source": "build/tests/ui-alignment-48/reference-flash.jpg"
+      },
+      "native": {
+        "url": "images/flash-native.png",
+        "sha256": "be7e240cacb55960fb2abe7438c939a9771dc6979108fd22e806d237671ab28f",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-flash.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "cs2-flash",
+      "label": "Флешка CS2 Бесплатная базовая тренировка",
+      "game": "cs2",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/cs2-flash-reference.jpg",
+        "sha256": "c459abab22ae615caf0cfb3cf5e1c64a327b7b4a4c888d339e429ca1e6c55f9a",
+        "source": "build/tests/ui-alignment-48/reference-cs2-flash.jpg"
+      },
+      "native": {
+        "url": "images/cs2-flash-native.png",
+        "sha256": "7bc506547d1c9c7059adec4a7e8c5feec26d2f367a4d9891a3f4e70c39105099",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-flash.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "task",
+      "label": "Параметры упражнения Сложность, длительность, флешки",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/images/task-reference.png",
+        "sha256": "ea7ae58a0d3779811b40a5792326968e576e4d6818f71c951cd29b166b8d7733",
+        "source": "build/tests/ui-alignment-50/reference-task.png"
+      },
+      "native": {
+        "url": "images/task-native.png",
+        "sha256": "09ae9c8f4f63b4823a7160846dd2b6c17647e45d50de3a26bcdf9bac128bbfeb",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-task.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "training",
+      "label": "Тренировка и HUD Прицел, таймер, FPS и пинг",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/training-reference.jpg",
+        "sha256": "85065f3caa14db71634dde0ee771a68b3300c4e59e118e3fda82a0a581df329f",
+        "source": "build/tests/ui-alignment-48/reference-training.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/training-native.png",
+        "sha256": "66764705a9c88901ae5c0b319d4fea77db0cd9392d856c8f4ab74be20a1f9f32",
+        "source": "build/tests/7f87234c71ec435fa80353ce68ae1688/cases/exercise_status_native/appdata/AIMFLASH_TESTS/7f87234c71ec435fa80353ce68ae1688/exercise-presentation/header-1920.png"
+      },
+      "receipt": "7f87234c71ec435fa80353ce68ae1688",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Изолированный компонент матча над настоящей тестовой ареной. Полная оболочка отдельно в «Итог через маршрут игры»."
+    },
+    {
+      "id": "result",
+      "label": "Результат тренировки Метрики, рекорд и следующий шаг",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/result-reference.jpg",
+        "sha256": "44dddbe439a45dc4fea14fee3dcd2fa327bdffb17cc7c435302a7f1b38585199",
+        "source": "build/tests/ui-alignment-48/reference-result.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/result-native.png",
+        "sha256": "0ed183241025c82b7992492f412a70e4fdde81a94234528fa060ee6378200a43",
+        "source": "build/tests/3da934b16dc34325b602cc17497cbfc9/runtime/appdata/AIMFLASH_TESTS/3da934b16dc34325b602cc17497cbfc9-ranked/persisted-results/saved-progress-1920-ru.png"
+      },
+      "receipt": "3da934b16dc34325b602cc17497cbfc9",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка. Боковая панель проверена с искусственным read-only источником и сохранённым результатом private native store; реальное начисление XP этим кадром не доказывается."
+    },
+    {
+      "id": "playlists",
+      "label": "Плейлисты Готовые и собственные наборы",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/playlists-reference.jpg",
+        "sha256": "8ccc7cd2959157dc668e768959efb5e64a1eabdad0901019ea1f3671509ebc40",
+        "source": "build/tests/ui-alignment-48/reference-playlists.jpg"
+      },
+      "native": {
+        "url": "images/playlists-native.png",
+        "sha256": "4c44a2158b4e08ed23eaaceed599e6944eaff274a958c35b9f64ea839e8c2ad0",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-playlists.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "cs2-playlists",
+      "label": "Коллекции тренировок CS2 Два базовых набора проекта",
+      "game": "cs2",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/cs2-playlists-reference.jpg",
+        "sha256": "7cee28ced3f7e14074e69c45dea3941294a588a2d4803e17496e22f4c4fe6084",
+        "source": "build/tests/ui-alignment-48/reference-cs2-playlists.jpg"
+      },
+      "native": {
+        "url": "images/cs2-playlists-native.png",
+        "sha256": "ffcc2bb8716e87f0e73304b64cd66156a2add55a211e64a7bb1d8728aacc54c4",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-playlists.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "editor",
+      "label": "Редактор плейлиста Состав, повторы и длительность",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/editor-reference.jpg",
+        "sha256": "9b84358be414c87ec23f079258613b6939fc800ad575073b11d6e9629ef992fb",
+        "source": "build/tests/ui-alignment-48/reference-editor.jpg"
+      },
+      "native": {
+        "url": "images/editor-native.png",
+        "sha256": "6744d4d8af5cd3b0b6cf59c5ed05d957636e1fc202f0d492e1b63d481e41a3ba",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-editor.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "daily",
+      "label": "Плейлист дня Состав и продолжение",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/daily-reference.jpg",
+        "sha256": "004651b43ff80250b23723e3ef9d0b6a019b43afdcca7c04834ecfe5554521df",
+        "source": "build/tests/ui-alignment-48/reference-daily.jpg"
+      },
+      "native": {
+        "url": "images/daily-native.png",
+        "sha256": "1af198babd34a11827ff1122fd14892881a995888b86b415dd18ea0ee8efe154",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-daily-playlist.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "challenge",
+      "label": "Испытание дня Прогресс и награда",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/images/challenge-reference.png",
+        "sha256": "b2b67344a5a36c7398d4befbdb2695a7043bd277d87ec2b8d8eaa5dc1060d930",
+        "source": "build/tests/ui-alignment-54/reference-challenge.png"
+      },
+      "native": {
+        "url": "images/challenge-native.png",
+        "sha256": "f0bda63cf8106062988d30d0b6cd0705b27c9da4fd3861fcd2840a4419ed970d",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-daily.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "weekly",
+      "label": "Задания Все три недельных и первые шаги",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/weekly-reference.jpg",
+        "sha256": "83559db699317878985dd48575ea44c44b11a9b1e8965dab5b14e22579a06ba5",
+        "source": "build/tests/ui-alignment-48/reference-weekly.jpg"
+      },
+      "native": {
+        "url": "images/weekly-native.png",
+        "sha256": "c460438da83da0798263d2f08aeb949655ecdcb8086c3280acfd38b2bbbf5168",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-weekly.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "onboarding",
+      "label": "Первое занятие Короткая проба без начислений",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/onboarding-reference.jpg",
+        "sha256": "975db5fdb7c975abf1a77615346ed3eb437030d65e229f76722ef00790125d82",
+        "source": "build/tests/ui-alignment-48/reference-onboarding.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/onboarding-native.png",
+        "sha256": "2b67bb8b866a8fe8c3bf20c639a36429e856959e470e9d2becbf01477d357a7e",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-onboarding.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "help",
+      "label": "Помощь Три блока слева и пояснение справа",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/help-reference.jpg",
+        "sha256": "c7cac038d06250ce03b076d008d9e3aa1a3bfb15cf2d428174530505e1ccc16c",
+        "source": "build/tests/ui-alignment-48/reference-help.jpg"
+      },
+      "native": {
+        "url": "images/help-native.png",
+        "sha256": "f36daa3afd3911bd3f1d029a9253e970e5c1e3351cd3faa3ddb469d7efbc6ad8",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-help.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "rating",
+      "label": "Рейтинг Калибровка в процессе",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/rating-reference.jpg",
+        "sha256": "a2d0f64d5860f26653a0ce053e1e6d04198025cf839db5fefbb4fc522749cd8a",
+        "source": "build/tests/ui-alignment-48/reference-rating.jpg"
+      },
+      "native": {
+        "url": "images/rating-native.png",
+        "sha256": "6f8f88a42395ef4136ca4dff2ee99239a781f5ee6c41bfa5d9674488263d22a6",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-rating.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "calibration-new",
+      "label": "Начало калибровки 0 из 10 матчей",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/calibration-new-reference.jpg",
+        "sha256": "b52ae04afb8709a73e52bceebd95854c40d8af447cfac2bd51ddf37c7c448f3e",
+        "source": "build/tests/ui-alignment-48/reference-calibration-new.jpg"
+      },
+      "native": {
+        "url": "images/calibration-new-native.png",
+        "sha256": "40f19b813a27fca8016c08fc91820d00975052b3df3622c096cd8f9df7e1eb6d",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-calibration.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "calibration-final",
+      "label": "Десятая карточка Окончательный ранг",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/calibration-final-reference.jpg",
+        "sha256": "7472f8b11ecd1f094d3d283d36b5a46e4a310b059a8b8ffd960b49f9a8765ee1",
+        "source": "build/tests/ui-alignment-48/reference-calibration-final.jpg"
+      },
+      "native": {
+        "url": "images/calibration-final-native.png",
+        "sha256": "8eac5d6858ceb94b3fd992a566222cbfeac70ed92235db2a55f01b4ca754abcd",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-calibration-10-presentation.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "calibrated",
+      "label": "Полученный ранг RR и путь к следующей ступени",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/calibrated-reference.jpg",
+        "sha256": "a5962c040c2c0f5e1030041d371b17f6cb5b429309469001f944216c7e3f1cbd",
+        "source": "build/tests/ui-alignment-48/reference-calibrated.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/calibrated-native.png",
+        "sha256": "2df0932e90958fc2dd3ce1416af087c476bfb8e4d2b92d3b96a20cb5ac3701b6",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-calibrated-presentation.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "rank-icons",
+      "label": "Все ранги D–S++ Буквы, плюсы и три степени огня",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/rank-icons-reference.jpg",
+        "sha256": "9765dee24f722e6e360982377917f17a6e3a5d5195b022c23b2d298c73978214",
+        "source": "build/tests/ui-alignment-48/reference-rank-icons.jpg"
+      },
+      "native": {
+        "url": "images/rank-icons-native.png",
+        "sha256": "290af6f609e4a673f85a40f3c997fa87150fe3911b6593dadd49ffcac155ccbd",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-rank-ladder-modal.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "recalibrate",
+      "label": "Перекалибровка Подтверждение и интервал 90 дней",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/recalibrate-reference.jpg",
+        "sha256": "3218e7e15fd66324360c8c547266619282c0f78d86a30d8be7f70967eedc4d98",
+        "source": "build/tests/ui-alignment-48/reference-recalibrate.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/recalibrate-native.png",
+        "sha256": "e4938edfd731f3715fcd1d6987d1e1fc68cb023ff8e06cd77a1bb2454c151539",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-recalibrate-confirm-presentation.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "recalibrate-wait",
+      "label": "Перекалибровка недоступна Дата следующего запуска",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/recalibrate-wait-reference.jpg",
+        "sha256": "c053bccefed1e6bb97a0f9c2b072cb0dd1e01d1246ae898103997144daf1f26c",
+        "source": "build/tests/ui-alignment-48/reference-recalibrate-wait.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/recalibrate-wait-native.png",
+        "sha256": "dbeb004cd1f0dac1cf81791f798bc8b21892e7871ffe26e1ddf1cf07d58a8596",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-recalibrate-wait-presentation.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "match-flow",
+      "label": "Матч целиком Матч найден, загрузка, раунды и результат",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-flow-reference.jpg",
+        "sha256": "ec7d20dcef05615ec0276caf5a8cfb90b4c43398b7b5e4005c0ddf9019a74dff",
+        "source": "build/tests/ui-alignment-48/reference-match-flow.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/match-flow-native.png",
+        "sha256": "399b994d43cd0086708f605c4e137c5b768c60c91f04d0f00ecfa2c68409e6b0",
+        "source": "build/tests/7f87234c71ec435fa80353ce68ae1688/cases/match_reference_visual/appdata/AIMFLASH_TESTS/7f87234c71ec435fa80353ce68ae1688/match-reference/valorant-match-found-presentation.png"
+      },
+      "receipt": "7f87234c71ec435fa80353ce68ae1688",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Изолированный компонент матча над настоящей тестовой ареной. Полная оболочка отдельно в «Итог через маршрут игры»."
+    },
+    {
+      "id": "queue",
+      "label": "Поиск матча Регион, пинг и отмена",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/queue-reference.jpg",
+        "sha256": "bfbc21769f9bcf6f24a88113f8dd1670ec6808cfb23448f7d2e99763b1a9f713",
+        "source": "build/tests/ui-alignment-48/reference-queue.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/queue-native.png",
+        "sha256": "fada4c17ed54098ef64929ab8e650090e5acd4988303cafee84fa2d49f10d0c0",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-queue-hub-presentation.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "warmup",
+      "label": "Бесконечная разминка Поиск продолжается",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/warmup-reference.jpg",
+        "sha256": "5f1958cdf7e72460e98f89b0acfdef752a69c9aaf25d98e4513fb0894b561c27",
+        "source": "build/tests/ui-alignment-48/reference-warmup.jpg"
+      },
+      "native": {
+        "url": "images/warmup-native.png",
+        "sha256": "355a3d7312b6e2ca143a0a33abbba295b99ce619b63afa4554b3a0c2eaee8725",
+        "source": "build/tests/65f616faa7e545e59b6f8238afaf966b/cases/steam_automatic_native/appdata/AIMFLASH_TESTS/65f616faa7e545e59b6f8238afaf966b/automatic-match/valorant-1920-warmup.png"
+      },
+      "receipt": "65f616faa7e545e59b6f8238afaf966b",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "stop-search",
+      "label": "Переход в тренировку Подтверждение остановки поиска",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/stop-search-reference.jpg",
+        "sha256": "709b1dd66ef47b597268c355301d0a85c4fe778d3f5ab0974baa493dcec26ab5",
+        "source": "build/tests/ui-alignment-48/reference-stop-search.jpg"
+      },
+      "native": {
+        "url": "images/stop-search-native.png",
+        "sha256": "07780b95bff68c0cff5b48d1c60e500ee0d89299b81517e183ee6ccd7d6c4202",
+        "source": "build/tests/65f616faa7e545e59b6f8238afaf966b/cases/steam_automatic_native/appdata/AIMFLASH_TESTS/65f616faa7e545e59b6f8238afaf966b/automatic-match/valorant-1920-confirmation.png"
+      },
+      "receipt": "65f616faa7e545e59b6f8238afaf966b",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "duel",
+      "label": "Дуэль Общий поиск и отдельное приглашение другу",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/duel-reference.jpg",
+        "sha256": "ecbd7bea6748240dd5ff690076831e1d75d14f02508f697faa80780d5866d5cc",
+        "source": "build/tests/ui-alignment-48/reference-duel.jpg"
+      },
+      "native": {
+        "url": "images/duel-native.png",
+        "sha256": "239ed21e70238163f99bd082483f73d14f66aacff7011bc45cc386dfcd109b82",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-duel.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "friends",
+      "label": "Steam Friends Профиль, чат, дуэль и удаление",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/friends-reference.jpg",
+        "sha256": "74b044c11cb159d60ccad16fd39dc5061ec9efccf66d2db06ff27f2b09fe0182",
+        "source": "build/tests/ui-alignment-48/reference-friends.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/friends-native.png",
+        "sha256": "0933f8c4ed7768d97006295747d9d42a9c1f49b8527c3b37f2168af9f485f82a",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-social-actions-ready-presentation.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "invite-in",
+      "label": "Входящее приглашение Согласие перед входом",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/invite-in-reference.jpg",
+        "sha256": "b5ebe622ae325788d3bc4dfcf6c409d2fabb221ef7be9ff9a43d0b1e68d58107",
+        "source": "build/tests/ui-alignment-48/reference-invite-in.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/invite-in-native.png",
+        "sha256": "5ec30c2504fb3ae051d7108856813fd198d501aa45c074a7b3df0b188c833661",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-invite-in-presentation.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "invite-other",
+      "label": "Другая игра Недоступная кнопка дуэли",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/invite-other-reference.jpg",
+        "sha256": "709c07c086a81e6c1740785e18631e6e5f6b258bc43c495825eb660ac74b295e",
+        "source": "build/tests/ui-alignment-48/reference-invite-other.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/invite-other-native.png",
+        "sha256": "d8da19960d6b1a902c26234f99a0dbc52eb08594c39adaf9e9190e1002830749",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-social-actions-other-game-presentation.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "invite-out",
+      "label": "Приглашение отправлено Ожидание и отмена",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/invite-out-reference.jpg",
+        "sha256": "3b45f21019f17fe29216b9497b052802e51cf3a1e223678c4d334333e6b0aed0",
+        "source": "build/tests/ui-alignment-48/reference-invite-out.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/invite-out-native.png",
+        "sha256": "267c65c8d52ea6721daa5a4d5d0816cc4f3f745ea0e59c5ba4c04a7eff171b4e",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-duel-entry-waiting.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "match-loading",
+      "label": "Загрузка матча Готовность обоих игроков",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-loading-reference.jpg",
+        "sha256": "6ed5cf977bc413faf0c546faa33e16eaafe8f6b159937d496c5018655a30852d",
+        "source": "build/tests/ui-alignment-48/reference-match-loading.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/match-loading-native.png",
+        "sha256": "9ac7ba61ee98fe11baf09473ee24489fe0751e9cccfcd2847d7bfcdf35eeab9e",
+        "source": "build/tests/7f87234c71ec435fa80353ce68ae1688/cases/match_reference_visual/appdata/AIMFLASH_TESTS/7f87234c71ec435fa80353ce68ae1688/match-reference/valorant-match-loading-ranks-presentation.png"
+      },
+      "receipt": "7f87234c71ec435fa80353ce68ae1688",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Изолированный компонент матча над настоящей тестовой ареной. Полная оболочка отдельно в «Итог через маршрут игры»."
+    },
+    {
+      "id": "match-first",
+      "label": "Первый раунд Подготовка 10 секунд",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-first-reference.jpg",
+        "sha256": "7183774f943405713d7a929df5f44b61a0787d336d854f752266e5e7460e32c3",
+        "source": "build/tests/ui-alignment-48/reference-match-first.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/match-first-native.png",
+        "sha256": "4d26e2f8a68d2daf14dfd51398636a1c4daddf39ebe99c82fbe3eb6f44b2080c",
+        "source": "build/tests/7f87234c71ec435fa80353ce68ae1688/cases/match_reference_visual/appdata/AIMFLASH_TESTS/7f87234c71ec435fa80353ce68ae1688/match-reference/valorant-match-first.png"
+      },
+      "receipt": "7f87234c71ec435fa80353ce68ae1688",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Изолированный компонент матча над настоящей тестовой ареной. Полная оболочка отдельно в «Итог через маршрут игры»."
+    },
+    {
+      "id": "match-next",
+      "label": "Следующий раунд Подготовка 5 секунд",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-next-reference.jpg",
+        "sha256": "50daa1c0dec1215d09a00a5b49ec8266cdc263df124634c9887c3b1ea1ff4c00",
+        "source": "build/tests/ui-alignment-48/reference-match-next.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/match-next-native.png",
+        "sha256": "759d5bbf6977e45b376aecd908be2588e5a95c22531b66b2247cd355db4b35a8",
+        "source": "build/tests/7f87234c71ec435fa80353ce68ae1688/cases/match_reference_visual/appdata/AIMFLASH_TESTS/7f87234c71ec435fa80353ce68ae1688/match-reference/valorant-match-next.png"
+      },
+      "receipt": "7f87234c71ec435fa80353ce68ae1688",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Изолированный компонент матча над настоящей тестовой ареной. Полная оболочка отдельно в «Итог через маршрут игры»."
+    },
+    {
+      "id": "round-win",
+      "label": "Победа в раунде Итог на 5 секунд",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/round-win-reference.jpg",
+        "sha256": "88e8c5eb03d2afea0dc62dfc2c39d9b4fda153cab9660f71af6093d6f8593b3c",
+        "source": "build/tests/ui-alignment-48/reference-round-win.jpg"
+      },
+      "native": {
+        "url": "images/round-win-native.png",
+        "sha256": "9adb52ab471f94bcd431598ca5f0a8ffc7176878bfaaf8b9c401d1218a2494b7",
+        "source": "build/tests/65f616faa7e545e59b6f8238afaf966b/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/65f616faa7e545e59b6f8238afaf966b/match-outcomes/valorant-round-win.png"
+      },
+      "receipt": "65f616faa7e545e59b6f8238afaf966b",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "round-loss",
+      "label": "Поражение в раунде Итог на 5 секунд",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/round-loss-reference.jpg",
+        "sha256": "0c6519ccaf523fc7e6a31363d3241df4c91ed665094468bddd29cefbce649113",
+        "source": "build/tests/ui-alignment-48/reference-round-loss.jpg"
+      },
+      "native": {
+        "url": "images/round-loss-native.png",
+        "sha256": "3959d3f30732fd18db035578cb802cb631b375aef1b94d12c3bea5115ed92ff9",
+        "source": "build/tests/65f616faa7e545e59b6f8238afaf966b/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/65f616faa7e545e59b6f8238afaf966b/match-outcomes/valorant-round-loss.png"
+      },
+      "receipt": "65f616faa7e545e59b6f8238afaf966b",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "round-draw",
+      "label": "Ничья в раунде Равный результат",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/round-draw-reference.jpg",
+        "sha256": "c488c43e77b8c00e65a409e1615739a27dc024219a95017bf6e3c21914e64e47",
+        "source": "build/tests/ui-alignment-48/reference-round-draw.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/round-draw-native.png",
+        "sha256": "143f428c77b9207f5d2bae91622d333b15fe621ef3f770bf3ca3fe110152a085",
+        "source": "build/tests/7f87234c71ec435fa80353ce68ae1688/cases/match_reference_visual/appdata/AIMFLASH_TESTS/7f87234c71ec435fa80353ce68ae1688/match-reference/valorant-round-draw.png"
+      },
+      "receipt": "7f87234c71ec435fa80353ce68ae1688",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Изолированный компонент матча над настоящей тестовой ареной. Полная оболочка отдельно в «Итог через маршрут игры»."
+    },
+    {
+      "id": "match-win",
+      "label": "Итог рейтинга Победа, RR и статистика",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-win-reference.jpg",
+        "sha256": "f011b0583fd24dacc6c59e5c1992d1579d9cf6419bdb49ccda4245748a8d212b",
+        "source": "build/tests/ui-alignment-48/reference-match-win.jpg"
+      },
+      "native": {
+        "url": "images/match-win-native.png",
+        "sha256": "199c8c2a6f82ed6689cec23fb450ee0bdf2219f17ea69922dd8e235684deb84d",
+        "source": "build/tests/65f616faa7e545e59b6f8238afaf966b/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/65f616faa7e545e59b6f8238afaf966b/match-outcomes/valorant-ranked-win-presentation.png"
+      },
+      "receipt": "65f616faa7e545e59b6f8238afaf966b",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "match-loss",
+      "label": "Поражение в матче Рейтинг и следующий шаг",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-loss-reference.jpg",
+        "sha256": "bd3010b3986a14d69c00afbe0f9e1545f07f226ae3c7026fa9ade28d4c7f0235",
+        "source": "build/tests/ui-alignment-48/reference-match-loss.jpg"
+      },
+      "native": {
+        "url": "images/match-loss-native.png",
+        "sha256": "c675de98ae592ba19b7f93c8b5527a9e8783a9d3012446171e72fc83f8af9432",
+        "source": "build/tests/65f616faa7e545e59b6f8238afaf966b/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/65f616faa7e545e59b6f8238afaf966b/match-outcomes/valorant-ranked-loss-presentation.png"
+      },
+      "receipt": "65f616faa7e545e59b6f8238afaf966b",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "match-draw",
+      "label": "Ничья в матче 0 видимого RR",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-draw-reference.jpg",
+        "sha256": "497c1f4d6cbb80601e677f757ad92cb86efd64764427df9a689cd03383998448",
+        "source": "build/tests/ui-alignment-48/reference-match-draw.jpg"
+      },
+      "native": {
+        "url": "images/match-draw-native.png",
+        "sha256": "e3fae281f42b397643d935099c80c029e45dc8b32e112bf64501fb8f797fed90",
+        "source": "build/tests/65f616faa7e545e59b6f8238afaf966b/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/65f616faa7e545e59b6f8238afaf966b/match-outcomes/valorant-confirmed-draw.png"
+      },
+      "receipt": "65f616faa7e545e59b6f8238afaf966b",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "match-void",
+      "label": "Матч не засчитан Без изменения ранга",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-void-reference.jpg",
+        "sha256": "1120109cd4c4489dc6935476a9c043a969e0f4f9af39a9d57a1bf46a7cb93d72",
+        "source": "build/tests/ui-alignment-48/reference-match-void.jpg"
+      },
+      "native": {
+        "url": "images/match-void-native.png",
+        "sha256": "2955753aae7e1b7f57ae6de189806975da90c8de2305bd215e69a92113964db6",
+        "source": "build/tests/65f616faa7e545e59b6f8238afaf966b/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/65f616faa7e545e59b6f8238afaf966b/match-outcomes/valorant-technical-abort.png"
+      },
+      "receipt": "65f616faa7e545e59b6f8238afaf966b",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "disconnect",
+      "label": "Потеря соединения Состояние ожидания и безопасный выход",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/disconnect-reference.jpg",
+        "sha256": "52f797c0731ed4412f1c2b48cc3ea2e82d7d60d177fa9b4c262343a4a56f33cf",
+        "source": "build/tests/ui-alignment-48/reference-disconnect.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/disconnect-native.png",
+        "sha256": "63a2ba7f48c979d8bf99943dcc53007b93c64a7ed9e9e418f4264260856ef559",
+        "source": "build/tests/7f87234c71ec435fa80353ce68ae1688/cases/match_reference_visual/appdata/AIMFLASH_TESTS/7f87234c71ec435fa80353ce68ae1688/match-reference/valorant-disconnect-presentation.png"
+      },
+      "receipt": "7f87234c71ec435fa80353ce68ae1688",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Изолированный компонент матча над настоящей тестовой ареной. Полная оболочка отдельно в «Итог через маршрут игры»."
+    },
+    {
+      "id": "duel-result",
+      "label": "Итог дуэли с другом Статистика без RR",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/duel-result-reference.jpg",
+        "sha256": "ebe2300ca43a83d31c5f8d53666a8a49e857da43ffb95338f5f51ce8ac357d3a",
+        "source": "build/tests/ui-alignment-48/reference-duel-result.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/duel-result-native.png",
+        "sha256": "644a33f12bd1c88207747756cfd6afca9b78c3e5e380bd58fdc3d9a76023bf56",
+        "source": "build/tests/7f87234c71ec435fa80353ce68ae1688/cases/match_reference_visual/appdata/AIMFLASH_TESTS/7f87234c71ec435fa80353ce68ae1688/match-reference/valorant-duel-result.png"
+      },
+      "receipt": "7f87234c71ec435fa80353ce68ae1688",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Изолированный компонент матча над настоящей тестовой ареной. Полная оболочка отдельно в «Итог через маршрут игры»."
+    },
+    {
+      "id": "unranked-result",
+      "label": "Итог обычной дуэли Без RR, повтор общего поиска",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/unranked-result-reference.jpg",
+        "sha256": "8727940b70086512dcf560a66a759d435d610a97ce3785e76ef1f3762ae4bd70",
+        "source": "build/tests/ui-alignment-48/reference-unranked-result.jpg"
+      },
+      "native": {
+        "url": "images/unranked-result-native.png",
+        "sha256": "755156d7dbe8ef62435a0d410231c9adf0986e13f82c735279cced33bcf8f3f9",
+        "source": "build/tests/65f616faa7e545e59b6f8238afaf966b/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/65f616faa7e545e59b6f8238afaf966b/match-outcomes/valorant-unranked-win.png"
+      },
+      "receipt": "65f616faa7e545e59b6f8238afaf966b",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "rematch",
+      "label": "Реванш Согласие, отказ и ожидание друга",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/rematch-reference.jpg",
+        "sha256": "9fcc117e07a77e5c205182a8b3dca3bbef1bb62e0e5e3f9a84b6362245c0fad9",
+        "source": "build/tests/ui-alignment-48/reference-rematch.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/rematch-native.png",
+        "sha256": "0afa57069a7df5fd6b475546bccf09a646ef04043df94d66f624c5acc07af2a7",
+        "source": "build/tests/7f87234c71ec435fa80353ce68ae1688/cases/match_reference_visual/appdata/AIMFLASH_TESTS/7f87234c71ec435fa80353ce68ae1688/match-reference/valorant-rematch.png"
+      },
+      "receipt": "7f87234c71ec435fa80353ce68ae1688",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Изолированный компонент матча над настоящей тестовой ареной. Полная оболочка отдельно в «Итог через маршрут игры»."
+    },
+    {
+      "id": "match-history",
+      "label": "Карточка матча Раунды и подробные показатели",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-history-reference.jpg",
+        "sha256": "5d91076c0c5d6165bcdc3dc613d7b064891740ecb0ca07ad59074b02e42f9593",
+        "source": "build/tests/ui-alignment-48/reference-match-history.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/match-history-native.png",
+        "sha256": "63257bf93a67b78ffbfb4855689325ad1805fbf501dae9aee82d8079ac685089",
+        "source": "build/tests/b795543a0e6b446ca00554947f457882/cases/ranked_history_native/appdata/AIMFLASH_TESTS/b795543a0e6b446ca00554947f457882/ranked-history/ru-1920-rounds.png"
+      },
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка. Изолированный компонент матча над тестовой ареной; общий shell здесь не воспроизводится.",
+      "receipt": "b795543a0e6b446ca00554947f457882"
+    },
+    {
+      "id": "profile",
+      "label": "Профиль Общий XP и сводка выбранного сезона",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/profile-reference.jpg",
+        "sha256": "4e2056c6e0797dd5430764d44111e1d5a7dc30aeeae2924d26896e5c6e321e1b",
+        "source": "build/tests/ui-alignment-48/reference-profile.jpg"
+      },
+      "native": {
+        "url": "images/profile-native.png",
+        "sha256": "239464a31dcbae1406dc589a91830bf93dfc033622038d8ac230d1be24cef5cc",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-profile.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "statistics",
+      "label": "Статистика Графики, история и условия тренировки",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/statistics-reference.jpg",
+        "sha256": "b9168ca7674adf85ca614a0988e6b1bb38693114cb60e46ccd1f4f492a01f7ad",
+        "source": "build/tests/ui-alignment-48/reference-statistics.jpg"
+      },
+      "native": {
+        "url": "images/statistics-native.png",
+        "sha256": "d477bec3a42a17db5162c0a42b15610baef39b63663c3ec404290d3a2879f7a2",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-detailed-statistics.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "result-saved",
+      "label": "Сохранённая история Просмотр прежнего результата",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/result-saved-reference.jpg",
+        "sha256": "daec25231d3117282f35cdc7f51966387531c4b5f012b6709c19b79dafdf92b1",
+        "source": "build/tests/ui-alignment-48/reference-result-saved.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/result-saved-native.png",
+        "sha256": "0ed183241025c82b7992492f412a70e4fdde81a94234528fa060ee6378200a43",
+        "source": "build/tests/3da934b16dc34325b602cc17497cbfc9/runtime/appdata/AIMFLASH_TESTS/3da934b16dc34325b602cc17497cbfc9-ranked/persisted-results/saved-1920-ru.png"
+      },
+      "receipt": "3da934b16dc34325b602cc17497cbfc9",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "result-partial",
+      "label": "Сравнения недоступны Метрики без ложных нулей",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/result-partial-reference.jpg",
+        "sha256": "17e31b266362ac85b2ddf6dd214e98f5dd8be2a80c29f9e6924447c89ba91aa3",
+        "source": "build/tests/ui-alignment-48/reference-result-partial.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/result-partial-native.png",
+        "sha256": "aa4fbe4fd46083a6133dfbf3f5a8fd36e18e8dc7f93354415411d286f171dc0b",
+        "source": "build/tests/3da934b16dc34325b602cc17497cbfc9/runtime/appdata/AIMFLASH_TESTS/3da934b16dc34325b602cc17497cbfc9-ranked/persisted-results/unavailable-1920-ru.png"
+      },
+      "receipt": "3da934b16dc34325b602cc17497cbfc9",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "leaderboard",
+      "label": "Рейтинг S++ Только 1000 лучших",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/leaderboard-reference.jpg",
+        "sha256": "d484b3f97ae43376f458cd3106c0bfb3df65d361570209da9b3428d43ee6b0f3",
+        "source": "build/tests/ui-alignment-48/reference-leaderboard.jpg"
+      },
+      "native": {
+        "url": "images/leaderboard-native.png",
+        "sha256": "e9e42680dc92bae1f177cc8067e1684c4cfc7fd48a2e405954ad707f749286aa",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-leaderboard-fixture-rows.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "total-score",
+      "label": "Общий счёт Отдельная таблица выбранной игры",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/total-score-reference.jpg",
+        "sha256": "5708c692392a8fb6822680a03e3263331e86b3d8887226a16e1d1b62b1107e31",
+        "source": "build/tests/ui-alignment-48/reference-total-score.jpg"
+      },
+      "native": {
+        "url": "images/total-score-native.png",
+        "sha256": "0603b7b7c5b9df3f265bb3117adff3c35bfed67c8414060f1ac699a56755eba2",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-total-score-fixture-rows.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "s1",
+      "label": "Архив сезона 1 Старые показатели только для просмотра",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/s1-reference.jpg",
+        "sha256": "6fb4007d712d11da0638172778a857a547814fdf9d4e1f44b28bb5377818a80c",
+        "source": "build/tests/ui-alignment-48/reference-s1.jpg"
+      },
+      "native": {
+        "url": "images/s1-native.png",
+        "sha256": "6191ac5705faaeaf57d661f7e8644f212010eb1e256168e968ec0cc7fdcbf61e",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-profile-s1.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "s1-cs2",
+      "label": "CS2 и архив S1 Явно недоступный архив",
+      "game": "cs2",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/s1-cs2-reference.jpg",
+        "sha256": "019ae76c069210a97de4c670979eb52dddad7ae34c1ec30f72c11dc863d7eafd",
+        "source": "build/tests/ui-alignment-48/reference-s1-cs2.jpg"
+      },
+      "native": {
+        "url": "images/s1-cs2-native.png",
+        "sha256": "7c4eec812962efa1241fdd500a0e7b0954176ce1ff757988cae2a1e5b0b744e9",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-profile.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "collections",
+      "label": "Инвентарь Эксклюзивные значок и рамка S1",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/collections-reference.jpg",
+        "sha256": "d9d49b0957ae2d56620dfba1828caf1228fce6098bb75620e70da425cd3c2e69",
+        "source": "build/tests/ui-alignment-48/reference-collections.jpg"
+      },
+      "native": {
+        "url": "images/collections-native.png",
+        "sha256": "1a87df9bbd5800e91bc6a4279704b488992d4d32881aad6bba31c9a56b63844b",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-inventory-equipped-presentation.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "achievements",
+      "label": "Достижения Открытые и ещё не полученные",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/achievements-reference.jpg",
+        "sha256": "3af154ea72ea90505364bd599df4211e62dec4384c15a29b4e05a3cabafe7257",
+        "source": "build/tests/ui-alignment-48/reference-achievements.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/achievements-native.png",
+        "sha256": "d743688de45e8351a44a35fbf34776683112955c4ea3da16d99d908c517823dd",
+        "source": "build/tests/88b44efa54284baea99a939f415d202a/AIMFLASH_TESTS/88b44efa54284baea99a939f415d202a/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-achievements-mixed-presentation.png"
+      },
+      "receipt": "88b44efa54284baea99a939f415d202a",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "fresh",
+      "label": "Новый аккаунт Пустой прогресс и первые шаги",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/fresh-reference.jpg",
+        "sha256": "faf892b2ea9237e769e6526e5570169f85157e199efc09eb07c9eb172ed5b5e0",
+        "source": "build/tests/ui-alignment-48/reference-fresh.jpg"
+      },
+      "native": {
+        "url": "images/fresh-native.png",
+        "sha256": "54672d336f913d4f3e81c32228486f2dd58a76a09042b05fc81d464f1b356a5f",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-fresh-home.png"
+      },
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта.",
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898"
+    },
+    {
+      "id": "season-empty",
+      "label": "Пустой сезон 2 Без подмешивания старых результатов",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/season-empty-reference.jpg",
+        "sha256": "1d55a6ac9bd255e0cdece6e49aeb91e45ffcd72f5141ec1cc10a5880fe48f668",
+        "source": "build/tests/ui-alignment-48/reference-season-empty.jpg"
+      },
+      "native": {
+        "url": "images/season-empty-native.png",
+        "sha256": "239464a31dcbae1406dc589a91830bf93dfc033622038d8ac230d1be24cef5cc",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-profile.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "settings-interface",
+      "label": "Общие Язык, сеть, FPS/пинг и обучение",
+      "game": "valorant",
+      "reference": {
+        "url": "images/settings-interface-reference.png",
+        "sha256": "f7fa3fc9c2799387192d854e03ec38c66796305457e67a138eb78b8cebc0780d",
+        "source": "build/tests/ui-alignment-59/reference-settings-interface.png"
+      },
+      "native": {
+        "url": "images/settings-interface-native.png",
+        "sha256": "8c57b655ed1a3a4dd2549609f855db6923d5c0eac6a0df069504525466f2f385",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-0.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "settings-mouse",
+      "label": "Мышь Чувствительность, DPI и конвертер",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/settings-mouse-reference.jpg",
+        "sha256": "e977a286c559935e340c91e8e831a10746afb8aa77d14cb756a637c7081f8f71",
+        "source": "build/tests/ui-alignment-48/reference-settings-mouse.jpg"
+      },
+      "native": {
+        "url": "images/settings-mouse-native.png",
+        "sha256": "56890f2c89c39841f3435d1d873db612b4c663bc927762a471709beded133710",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-1.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "settings-crosshair",
+      "label": "Прицел Профили, цвет, импорт VAL/CS2",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/settings-crosshair-reference.jpg",
+        "sha256": "d590f9444fb93c1befed0ff21c5cf3d71cb2a556a32ee3c005a84a613995d325",
+        "source": "build/tests/ui-alignment-48/reference-settings-crosshair.jpg"
+      },
+      "native": {
+        "url": "images/settings-crosshair-native.png",
+        "sha256": "f35bd0b90e5a076f98b8709995a4361f94183dbc9fd4dce53dd319b90392ec3c",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-2.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "settings-display",
+      "label": "Экран Разрешение, графика и лимиты FPS",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/settings-display-reference.jpg",
+        "sha256": "86c8b95f5d502427e080293621feca9fd951d0495a01c007f9680e051225d9e9",
+        "source": "build/tests/ui-alignment-48/reference-settings-display.jpg"
+      },
+      "native": {
+        "url": "images/settings-display-native.png",
+        "sha256": "1c8b0d1e2e4a903be53646be1edbf7b02aba9999137d1bfa29ad49047984f4f8",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-3.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "settings-audio",
+      "label": "Звук Громкость, эффекты и прослушивание",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/settings-audio-reference.jpg",
+        "sha256": "4f1f7c2b906aff4d91441dc55bac77b3e071796d1256c1b0431d5c165e028f62",
+        "source": "build/tests/ui-alignment-48/reference-settings-audio.jpg"
+      },
+      "native": {
+        "url": "images/settings-audio-native.png",
+        "sha256": "cffacf0103757568ac18b4c82a2baf4792102fc6cde1ac43e824d3dd22b24c32",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-4.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "settings-visual",
+      "label": "Оформление Мишени, карта, светлая/тёмная тема",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/settings-visual-reference.jpg",
+        "sha256": "78fb63c97a17e38602d563a32ec720102a3676a030c954d1fc0a982ca7b6d409",
+        "source": "build/tests/ui-alignment-48/reference-settings-visual.jpg"
+      },
+      "native": {
+        "url": "images/settings-visual-native.png",
+        "sha256": "8dfaae0e843224694c066950598d3e558d874e34e3c0f2ea7f75c223e6e1e61a",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-5.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "arena-light",
+      "label": "Светлая арена Скайбокс, неон и светлая тема",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/arena-light-reference.jpg",
+        "sha256": "7d2fda511fae6a6c61ab42203666ee36f719c6d4214a5753a0359b4f4425044e",
+        "source": "build/tests/ui-alignment-48/reference-arena-light.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/arena-light-native.png",
+        "sha256": "3dc0f574b5b7a04fd17fa379e1c5418abbec42e1e92796704f6efbc7292ce4ba",
+        "source": "build/tests/235069e9dadf425fab790c14f47ceb22/cases/arena_reference_native/appdata/AIMFLASH_TESTS/235069e9dadf425fab790c14f47ceb22/game-visuals/valorant-arena-light.png"
+      },
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка.",
+      "receipt": "235069e9dadf425fab790c14f47ceb22"
+    },
+    {
+      "id": "arena-dark",
+      "label": "Тёмная арена Те же игровые условия, другое освещение",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/arena-dark-reference.jpg",
+        "sha256": "d5cf113f2bf83a800123cfbdf40d9b1e98560c0a91f7eba285734dc1c22ad108",
+        "source": "build/tests/ui-alignment-48/reference-arena-dark.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/arena-dark-native.png",
+        "sha256": "45b888aa92c82ee4e115d75ac42857a621232d3eaedcebffd644a9c49287b60e",
+        "source": "build/tests/235069e9dadf425fab790c14f47ceb22/cases/arena_reference_native/appdata/AIMFLASH_TESTS/235069e9dadf425fab790c14f47ceb22/game-visuals/valorant-arena-dark.png"
+      },
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка.",
+      "receipt": "235069e9dadf425fab790c14f47ceb22"
+    },
+    {
+      "id": "cs2-crosshair",
+      "label": "Прицел CS2 Отдельный код и настройки",
+      "game": "cs2",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/cs2-crosshair-reference.jpg",
+        "sha256": "afa95e76a9024d1795ac13c42beec1ef9a2d2c1c55e711439af378f6c12cea7f",
+        "source": "build/tests/ui-alignment-48/reference-cs2-crosshair.jpg"
+      },
+      "native": {
+        "url": "images/cs2-crosshair-native.png",
+        "sha256": "0908be3c9a176f4eb3679234599b3ba5dd28dc541691684bcd69043a7c1dfebb",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-settings-2.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "save-error",
+      "label": "Ошибка автосохранения Изменение не потеряно из формы",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/save-error-reference.jpg",
+        "sha256": "7bf78ffa2f9ea0c3714222e43a49b0825a84b594ef8458f4fef3cc1b125bbbee",
+        "source": "build/tests/ui-alignment-48/reference-save-error.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/save-error-native.png",
+        "sha256": "ca57bdc275490119cfe056fa21ab4bd4bc088701a04bb4aaba1c9cc531ca20b3",
+        "source": "build/tests/b101710ff35340629f4212510392ae87/AIMFLASH_TESTS/b101710ff35340629f4212510392ae87/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-save-error-presentation.png"
+      },
+      "receipt": "b101710ff35340629f4212510392ae87",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "free",
+      "label": "Без Premium Точные ограничения доступа",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/free-reference.jpg",
+        "sha256": "ed44516b34ba189d67a5e4cc82cf6bd7f3ff8087a4bce4201a28f402b9fc4ada",
+        "source": "build/tests/ui-alignment-48/reference-free.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/free-native.png",
+        "sha256": "4a9326226cfb827e3324335bd1daa7824474ca7b3fbdaddce6aa013ef73f4d9b",
+        "source": "build/tests/b101710ff35340629f4212510392ae87/AIMFLASH_TESTS/b101710ff35340629f4212510392ae87/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-free-settings.png"
+      },
+      "receipt": "b101710ff35340629f4212510392ae87",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud и автосохранение Общие настройки и данные этого ПК",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/cloud-reference.jpg",
+        "sha256": "9afe7590b47958bdcc3ae04da139ec23d03913dfbe15ad273b0a5e131bb90902",
+        "source": "build/tests/ui-alignment-48/reference-cloud.jpg"
+      },
+      "native": {
+        "url": "images/cloud-native.png",
+        "sha256": "3f8f17ae33044608cbc35390b7e5603441af73dcf7584cbba74c198ff4bfec08",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-cloud-presentation.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "cloud-pending",
+      "label": "Синхронизация Не блокирует главное меню",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/cloud-pending-reference.jpg",
+        "sha256": "9afe7590b47958bdcc3ae04da139ec23d03913dfbe15ad273b0a5e131bb90902",
+        "source": "build/tests/ui-alignment-48/reference-cloud-pending.jpg"
+      },
+      "native": {
+        "url": "images/cloud-pending-native.png",
+        "sha256": "3f8f17ae33044608cbc35390b7e5603441af73dcf7584cbba74c198ff4bfec08",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-cloud-pending-presentation.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "cloud-error",
+      "label": "Ошибка Cloud Состояние и пояснение",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/cloud-error-reference.jpg",
+        "sha256": "909b6b3b99ec9401e25751862346822fb2be71036ee5e1f766046d336df5d397",
+        "source": "build/tests/ui-alignment-48/reference-cloud-error.jpg"
+      },
+      "native": {
+        "url": "images/cloud-error-native.png",
+        "sha256": "90ef76d3906b7b449969ac991f21bbccd4f1db821b41396dcb4a3467bd295828",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-cloud-error-presentation.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "local-conflict",
+      "label": "Конфликт локальных данных Защита прогресса",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/local-conflict-reference.jpg",
+        "sha256": "3c07506a7293f7e9ed60fef45a0cb7e279cb3d661a99daac37c3b45c8fe898c5",
+        "source": "build/tests/ui-alignment-48/reference-local-conflict.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/local-conflict-native.png",
+        "sha256": "3853d7376eb102fd9cddea3c58b65a09bee0147321290f349846e9e29cfad9d5",
+        "source": "build/tests/b101710ff35340629f4212510392ae87/AIMFLASH_TESTS/b101710ff35340629f4212510392ae87/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-local-conflict-presentation.png"
+      },
+      "receipt": "b101710ff35340629f4212510392ae87",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка."
+    },
+    {
+      "id": "protected",
+      "label": "Защита прогресса Неизвестное не заменяется нулём",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/protected-reference.jpg",
+        "sha256": "7452b9e3a7e530b516f65d07bc07d33bf68dca4b645128e01f0ba874b01ad352",
+        "source": "build/tests/ui-alignment-48/reference-protected.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/images/protected-native.png",
+        "sha256": "0771baa200a0e49edebcd9cdb0f704093a6021269936fcbb4da9698f39e699d6",
+        "source": "build/tests/b101710ff35340629f4212510392ae87/AIMFLASH_TESTS/b101710ff35340629f4212510392ae87/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-protected-presentation.png"
+      },
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. Этот кадр не переснимался в UI50–53. Его применимость ограничена изменениями из verification.json; это не новый PASS. UI49 · настоящий Godot renderer, искусственные профили, Steam SDK=0. Данные, доступ и имена фикстур могут отличаться от макета; это не полная визуальная приёмка.",
+      "receipt": "b101710ff35340629f4212510392ae87"
+    },
+    {
+      "id": "offline",
+      "label": "Без Steam Локальная тренировка доступна",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/offline-reference.jpg",
+        "sha256": "c93ded374261c2c27e1425a2e991de082d3d1e27229473dd0a5408405ed06c4e",
+        "source": "build/tests/ui-alignment-48/reference-offline.jpg"
+      },
+      "native": {
+        "url": "images/offline-native.png",
+        "sha256": "e32dc4dfaf42d8af02f8f937e9be395a56fde55d29280d2e8479ab8e4cd139e1",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-offline-presentation.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "notifications",
+      "label": "Уведомления Сохранения и важные события",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/notifications-reference.jpg",
+        "sha256": "49008866816511f5d40aaccd943da500f912c83267aa15e571a310fa7d7594db",
+        "source": "build/tests/ui-alignment-48/reference-notifications.jpg"
+      },
+      "native": {
+        "url": "images/notifications-native.png",
+        "sha256": "32ca0e87ab509863443f1c11aa9195fc31a20846e6c4025441026771fc73d77d",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-notifications.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "news",
+      "label": "Что нового Состав большого патча и история версии",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/news-reference.jpg",
+        "sha256": "1c1cde86432c146f3fea1968db39fb43dca1c56e3c2685b530c353b905d50b8b",
+        "source": "build/tests/ui-alignment-48/reference-news.jpg"
+      },
+      "native": {
+        "url": "images/news-native.png",
+        "sha256": "20cb24314566c7bb408e7b15358d0060f86419859fceaac33f4681abaa8be762",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-news.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "about",
+      "label": "О проекте Контакты и сообщество",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/about-reference.jpg",
+        "sha256": "fa3ea6be18df7a0050b4a48994786a219488db141bc2d1ea4a57c9bc7ebcf588",
+        "source": "build/tests/ui-alignment-48/reference-about.jpg"
+      },
+      "native": {
+        "url": "images/about-native.png",
+        "sha256": "3320c999a5af36f9d4e1c45c4667db24165c97478a5feb0f80f51ea2527ae5a4",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-about.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "diagnostics",
+      "label": "Диагностика Обезличенный отчёт для поддержки",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/diagnostics-reference.jpg",
+        "sha256": "c5c40bb186ca1123cdef1b3594da67cd25219e390b6a3df8edaef1cdd4322a5d",
+        "source": "build/tests/ui-alignment-48/reference-diagnostics.jpg"
+      },
+      "native": {
+        "url": "../comparison-ui54/../comparison-ui50/images/diagnostics-native.png",
+        "sha256": "c1c921e78f8af633b77ddd77352d2c1ed5eb09ab91812f9b9731479dacc33aee",
+        "source": "build/tests/a94a40aa5194469fb82b7e04d783f267/cases/local_diagnostics_native/appdata/AIMFLASH_TESTS/a94a40aa5194469fb82b7e04d783f267/diagnostics/diagnostics-ru-1920x1080.png"
+      },
+      "receipt": "a94a40aa5194469fb82b7e04d783f267",
+      "status": "UI54 · сохранённый кадр",
+      "note": "Кадр не переснимался в UI59–63. Прежнее свидетельство, границы — в verification.json. Кадр не переснимался в UI54–58. Прежнее свидетельство, границы — в verification.json. UI50–53 · свежий Godot renderer, искусственные профили, Steam SDK=0. Разные значения относятся к фикстурам; полная визуальная приёмка открыта. Диалог в отдельном private viewport; фон родительского меню здесь не воспроизводится. Копирование/экспорт и исключение персональных данных проверены отдельным контрактом."
+    },
+    {
+      "id": "all-states",
+      "label": "Дополнительные состояния Прежний полный каталог F8 и ошибки плейлистов",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/all-states-reference.jpg",
+        "sha256": "9f8301bcf7b897a640e7708fa092085eae825a5b9f22951cfed3335fc055ed84",
+        "source": "build/tests/ui-alignment-48/reference-all-states.jpg"
+      },
+      "status": "Только макет — инструмент проверки",
+      "note": "Test navigation catalogue, not a player screen."
+    },
+    {
+      "id": "cs2-flash-task",
+      "label": "CS2 · параметры флешки",
+      "game": "cs2",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/images/cs2-flash-task-reference.png",
+        "sha256": "0f98f7e982b27e1b4d05990075dd25a4dae9b2ac281bc6562cf3dea196242ca9",
+        "source": "build/tests/ui-alignment-50/reference-cs2-task.png"
+      },
+      "native": {
+        "url": "images/cs2-flash-task-native.png",
+        "sha256": "ebd7c8f5a2160901b8d37e3aa59bf5111354121cf61f2b2185bdd454528639f7",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-flash-task.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "cs2-flash-preview",
+      "label": "CS2 · анимированный 2D-предпросмотр",
+      "game": "cs2",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/images/cs2-flash-preview-reference.png",
+        "sha256": "9d56121f66d9878d5b45da34deb65f7258e028fc78adc36ca5c100aaebed7091",
+        "source": "build/tests/ui-alignment-50/reference-cs2-preview.png"
+      },
+      "native": {
+        "url": "images/cs2-flash-preview-native.png",
+        "sha256": "c5a64cde9a0ecd48df2386d9fed86f89f6bf22343312fa16602cf6e10320d52b",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-flash-preview.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "converter-calculated",
+      "label": "Мышь · результат конвертера",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/converter-calculated-reference.jpg",
+        "sha256": "d956997e768a91d834a11fc6c193dc80eb3549740f55e057250633ebdff30397",
+        "source": "build/tests/ui-alignment-48/reference-converter-calculated.jpg"
+      },
+      "native": {
+        "url": "images/converter-calculated-native.png",
+        "sha256": "cfa71797363e123c048728990ac711d13a187d94cfff1223d6cfcab0cb8bf6e8",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-converter-calculated.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта."
+    },
+    {
+      "id": "match-route",
+      "label": "Итог через маршрут игры Шапка, подвал, карточка и продолжение",
+      "game": "valorant",
+      "reference": {
+        "url": "../comparison-ui54/../comparison-ui50/../comparison-ui49/../comparison-ui48/images/match-draw-reference.jpg",
+        "sha256": "497c1f4d6cbb80601e677f757ad92cb86efd64764427df9a689cd03383998448",
+        "source": "build/tests/ui-alignment-48/reference-match-draw.jpg"
+      },
+      "native": {
+        "url": "images/match-route-native.png",
+        "sha256": "9239e60f670992f1ee6f53457e91d558bcc8bb219330fd45e2c9a21a53ba948f",
+        "source": "build/tests/70fe6e96c786436f96d0f3cbb0fdb82a/training-contract-data/prepared_online_route_contract-visual/appdata/AIMFLASH_TESTS/70fe6e96c786436f96d0f3cbb0fdb82a-ranked/prepared-training-visual/ranked-match-result.png"
+      },
+      "receipt": "70fe6e96c786436f96d0f3cbb0fdb82a",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта. Full PreparedOnlineFlow shell; first calibration fixture, not the calibrated reference account."
+    },
+    {
+      "id": "daily-expanded",
+      "label": "Плейлист дня Раскрытое упражнение, показатели и графики",
+      "game": "valorant",
+      "native": {
+        "url": "images/daily-expanded-native.png",
+        "sha256": "e5f553d8ff68bd9ed694f1adae96a5e19af43c8a1861d29513817adc9ab0e9a1",
+        "source": "build/tests/cf003b4dc6ea4c028b001f62507ea898/AIMFLASH_TESTS/cf003b4dc6ea4c028b001f62507ea898/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-daily-playlist-expanded.png"
+      },
+      "receipt": "cf003b4dc6ea4c028b001f62507ea898",
+      "status": "Текущая проверка",
+      "note": "UI59–63: свежий Godot-рендер с искусственным профилем, без настоящих Steam и данных игрока. Значения и стадии аккаунта отличаются; полная визуальная приёмка открыта.",
+      "reference": {
+        "url": "../comparison-ui54/images/daily-expanded-reference.png",
+        "sha256": "1632fe9b03c8626be0e2728f6a2228e9941a071bf6c2cb884e9cc1f9a77a8666",
+        "source": "build/tests/ui-alignment-54/reference-daily-expanded.png"
+      }
+    }
+  ]
+}
