@@ -2345,7 +2345,7 @@ function premiumContent(feature){
  const title=unverified?'Проверка Premium недоступна':demo.premium?'Premium активен':'Premium Upgrade';
  const actions=unverified?btn('Проверить подключение','retry','primary'):demo.premium?'<span class="af-chip af-good">Приобретено</span>':btn('Открыть в Steam','store','primary','external-link');
  const options=[
-  {features:['custom_playlists'],title:'Свои плейлисты',detail:'Создание, импорт и экспорт наборов упражнений.'},
+  {features:['custom_playlists'],title:'Свои плейлисты',detail:'Создание, импорт, экспорт и дополнительные программы тренировки.'},
   {features:['extended_local_statistics'],title:'Детальная статистика',detail:'История раундов, графики и результаты по упражнениям.'},
   {features:['full_crosshair_customization','valorant_crosshair_import'],title:'Настройка прицела',detail:'Расширенные параметры, профили и импорт из VALORANT.'},
   {features:['target_customization','premium_map_themes'],title:'Мишени и карта',detail:'Дополнительные формы, прозрачность и оформление.'},
@@ -3158,7 +3158,7 @@ function discordSupportBanner(){
 }
 function about(){
  return `<header class="af-about-heading"><div class="af-team-brand">${projectImage('team','Team Finder','af-team-logo')}<span class="af-kicker">TEAM FINDER</span></div><h1>AIM/FLASH Trainer</h1><p class="af-small af-muted">Тренировка точности и реакции.</p></header>`+
- `<div class="af-about-layout af-section"><div class="af-stack">${card('О проекте',`<p class="af-small af-muted">${esc(PROJECT.about_sections[0].body)}</p>`)}${card('Premium',`<p class="af-small af-muted">Больше возможностей для вашей тренировки.</p><div class="af-actions">${btn('Возможности Premium','premium','ghost')}${!allowed('full_crosshair_customization')?btn('Открыть в Steam','premium','primary','external-link'):''}</div>`)}${discordSupportBanner()}</div><div class="af-stack">${card('Что нового',`<h3>1.0.4 · отзывчивость интерфейса</h3><p class="af-small af-muted">Переходы между экранами, повторное открытие настроек и сохранение получили оптимизации.</p>`)}${card('Важно',`<p class="af-small af-muted">${esc(PROJECT.about_sections[1].body)}</p>`)}</div></div>`;
+ `<div class="af-about-layout af-section"><div class="af-stack">${card('О проекте',`<p class="af-small af-muted">${esc(PROJECT.about_sections[0].body)}</p>`)}${card('Premium',`<p class="af-small af-muted">Больше возможностей для вашей тренировки.</p><div class="af-actions">${btn('Возможности Premium','premium','ghost')}${!allowed('full_crosshair_customization')?btn('Открыть в Steam','premium','primary','external-link'):''}</div>`)}${discordSupportBanner()}</div><div class="af-stack">${card('Что нового',`<h3>Большой патч · предпросмотр</h3><p class="af-small af-muted">Готовим большое обновление: профили VALORANT и CS2, новые матчи и обновлённый интерфейс.</p>`)}${card('Важно',`<p class="af-small af-muted">${esc(PROJECT.about_sections[1].body)}</p>`)}</div></div>`;
 }
 function discoveryAction(action,value){
  if(action==='quests-tab'){
