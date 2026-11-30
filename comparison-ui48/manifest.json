@@ -1,0 +1,1538 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "scope": "Synthetic fixture screenshots only; no live Steam or player data",
+  "receipts": [
+    "build/tests/76181002dffa433da5d1e2a9b13deddf/result.json",
+    "build/tests/e72b077dcb854e41bfc7db060e09b3e0/result.json",
+    "build/tests/b67a6b86c33f474cb64d9c8a87d2a514/result.json",
+    "build/tests/5c0432660f4344d9b54b5f23094ab266/result.json",
+    "build/tests/7679cf48a9ad4f5a98f7b8dec07b31e3/result.json",
+    "build/tests/7c2dbeda62534f938ce6b6888323d3c9/result.json",
+    "build/tests/82732b19f3eb4f198f5b9959560a9254/result.json",
+    "build/tests/18aa941166ce4c718ec474426baf89b8/result.json",
+    "build/tests/d3aad139bcc544e9b35d2930d417e560/result.json"
+  ],
+  "states": [
+    {
+      "id": "home",
+      "label": "Главная Все режимы, продолжение и задания",
+      "game": "valorant",
+      "reference": {
+        "url": "images/home-reference.jpg",
+        "sha256": "1ff0c00712e77af21ee9c7b8c945b634ef5a67fd992f7f376635ea372bd05239",
+        "source": "build/tests/ui-alignment-48/reference-home.jpg"
+      },
+      "native": {
+        "url": "images/home-native.png",
+        "sha256": "4875004efe7f014dfd66e3b64bb114182303af7a8e591883e9aff0d2869d9bda",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-home.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "choice",
+      "label": "Выбор игры Полноэкранный первый вход",
+      "game": "valorant",
+      "reference": {
+        "url": "images/choice-reference.jpg",
+        "sha256": "4a9e8fbd727991934d807f8fc1f225bd86a1c3398b4a6d1fdf446cdff912a409",
+        "source": "build/tests/ui-alignment-48/reference-choice.jpg"
+      },
+      "native": {
+        "url": "images/choice-native.png",
+        "sha256": "02a8c5acf1a25db69825651672d859a67a5113fe07aa7577979b812e8fc4cad2",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/game-choice.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "loader",
+      "label": "Загрузка Логотип и заполняемая шкала",
+      "game": "valorant",
+      "reference": {
+        "url": "images/loader-reference.jpg",
+        "sha256": "410a56b12a39c8999062421d9a9d28dcbf8bb13484f1df96fd7801b77812e257",
+        "source": "build/tests/ui-alignment-48/reference-loader.jpg"
+      },
+      "native": {
+        "url": "images/loader-native-earlier.png",
+        "sha256": "5f031e1af900551883843e5822778632ddc0d5abccd4f4b9ff3ef1732ed892f2",
+        "source": "build/tests/0f75a4fc16f54a41aa1431192a670708/cases/startup_loading_native/appdata/AIMFLASH_TESTS/0f75a4fc16f54a41aa1431192a670708/startup-native/1920x1080-sync.png"
+      },
+      "status": "Прежний кадр — нужна пересъёмка",
+      "note": "Историческое свидетельство. Текущее визуальное соответствие этим кадром не принято."
+    },
+    {
+      "id": "aim",
+      "label": "Aim-тренировки Каталог, навыки, поиск, избранное",
+      "game": "valorant",
+      "reference": {
+        "url": "images/aim-reference.jpg",
+        "sha256": "7ebb885abf33d178ccd05934834a98a0bf607f643cad4ae4ce319b5e587fefad",
+        "source": "build/tests/ui-alignment-48/reference-aim.jpg"
+      },
+      "native": {
+        "url": "images/aim-native.png",
+        "sha256": "08d93ed54906e9d602298841b4da666b30293433f8472f8b362d21df045a981d",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-aim.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "flash",
+      "label": "Флешки VALORANT Способности и выбор набора",
+      "game": "valorant",
+      "reference": {
+        "url": "images/flash-reference.jpg",
+        "sha256": "aaf6b30d51453f33dfa796521a90a170db547d56c3e3f897b27239882b8dc1c6",
+        "source": "build/tests/ui-alignment-48/reference-flash.jpg"
+      },
+      "native": {
+        "url": "images/flash-native.png",
+        "sha256": "201651c11692d857e688952dc02aafe42f43dfc90ca9640480d1b698e278d20c",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-flash.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "cs2-flash",
+      "label": "Флешка CS2 Бесплатная базовая тренировка",
+      "game": "cs2",
+      "reference": {
+        "url": "images/cs2-flash-reference.jpg",
+        "sha256": "c459abab22ae615caf0cfb3cf5e1c64a327b7b4a4c888d339e429ca1e6c55f9a",
+        "source": "build/tests/ui-alignment-48/reference-cs2-flash.jpg"
+      },
+      "native": {
+        "url": "images/cs2-flash-native.png",
+        "sha256": "9d6de0cf576bca5aa20a768ef0b554986ef9a0fafa514e9f408fbd4afde9d2d3",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-flash.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "task",
+      "label": "Параметры упражнения Сложность, длительность, флешки",
+      "game": "valorant",
+      "reference": {
+        "url": "images/task-reference.jpg",
+        "sha256": "38f405d72d3c8c969d0f709763f488800e697257b9a488e64997efb8d456b042",
+        "source": "build/tests/ui-alignment-48/reference-task.jpg"
+      },
+      "native": {
+        "url": "images/task-native.png",
+        "sha256": "48cc981e85ffa5ea73ba289291e881da0f7e0f2359a1d5efba239cd498590ae8",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-task.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "training",
+      "label": "Тренировка и HUD Прицел, таймер, FPS и пинг",
+      "game": "valorant",
+      "reference": {
+        "url": "images/training-reference.jpg",
+        "sha256": "85065f3caa14db71634dde0ee771a68b3300c4e59e118e3fda82a0a581df329f",
+        "source": "build/tests/ui-alignment-48/reference-training.jpg"
+      },
+      "native": {
+        "url": "images/training-native.png",
+        "sha256": "43aa17447dadd7dfe552b40603b931858f15679cb9c0785178e8bca4705df347",
+        "source": "build/tests/76181002dffa433da5d1e2a9b13deddf/cases/exercise_status_native/appdata/AIMFLASH_TESTS/76181002dffa433da5d1e2a9b13deddf/exercise-presentation/header-1920.png"
+      },
+      "receipt": "76181002dffa433da5d1e2a9b13deddf",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "result",
+      "label": "Результат тренировки Метрики, рекорд и следующий шаг",
+      "game": "valorant",
+      "reference": {
+        "url": "images/result-reference.jpg",
+        "sha256": "44dddbe439a45dc4fea14fee3dcd2fa327bdffb17cc7c435302a7f1b38585199",
+        "source": "build/tests/ui-alignment-48/reference-result.jpg"
+      },
+      "native": {
+        "url": "images/result-native.png",
+        "sha256": "7484161a376c75394d78423a4b8d5afcad43146a0163fed1221e38693f4f0745",
+        "source": "build/tests/5c0432660f4344d9b54b5f23094ab266/runtime/appdata/AIMFLASH_TESTS/5c0432660f4344d9b54b5f23094ab266-ranked/persisted-results/saved-1920-ru.png"
+      },
+      "receipt": "5c0432660f4344d9b54b5f23094ab266",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "playlists",
+      "label": "Плейлисты Готовые и собственные наборы",
+      "game": "valorant",
+      "reference": {
+        "url": "images/playlists-reference.jpg",
+        "sha256": "8ccc7cd2959157dc668e768959efb5e64a1eabdad0901019ea1f3671509ebc40",
+        "source": "build/tests/ui-alignment-48/reference-playlists.jpg"
+      },
+      "native": {
+        "url": "images/playlists-native.png",
+        "sha256": "4a57544697b33b6d5446711ed082fa0e9aae627eb181c276e8e74b21da4b6a6b",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-playlists.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "cs2-playlists",
+      "label": "Коллекции тренировок CS2 Два базовых набора проекта",
+      "game": "cs2",
+      "reference": {
+        "url": "images/cs2-playlists-reference.jpg",
+        "sha256": "7cee28ced3f7e14074e69c45dea3941294a588a2d4803e17496e22f4c4fe6084",
+        "source": "build/tests/ui-alignment-48/reference-cs2-playlists.jpg"
+      },
+      "native": {
+        "url": "images/cs2-playlists-native.png",
+        "sha256": "1bebb4698740cef207b19a6a49e52397b1d807e9b8af2b600464bf99bed375a1",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-playlists.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "editor",
+      "label": "Редактор плейлиста Состав, повторы и длительность",
+      "game": "valorant",
+      "reference": {
+        "url": "images/editor-reference.jpg",
+        "sha256": "9b84358be414c87ec23f079258613b6939fc800ad575073b11d6e9629ef992fb",
+        "source": "build/tests/ui-alignment-48/reference-editor.jpg"
+      },
+      "native": {
+        "url": "images/editor-native.png",
+        "sha256": "5b54d71c6c4023159d0ed94d55391cac8894fd524ce1dc32c415a969114fe1fd",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-editor.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "daily",
+      "label": "Плейлист дня Состав и продолжение",
+      "game": "valorant",
+      "reference": {
+        "url": "images/daily-reference.jpg",
+        "sha256": "004651b43ff80250b23723e3ef9d0b6a019b43afdcca7c04834ecfe5554521df",
+        "source": "build/tests/ui-alignment-48/reference-daily.jpg"
+      },
+      "native": {
+        "url": "images/daily-native.png",
+        "sha256": "6e90b26a539e08d62b8c50ff2a95b8666644a5f1bb8c8301b2bde13ee7643e6f",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-daily-playlist.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "challenge",
+      "label": "Испытание дня Прогресс и награда",
+      "game": "valorant",
+      "reference": {
+        "url": "images/challenge-reference.jpg",
+        "sha256": "0b0c228bd371c46bf69711753da82f90c9183ccfe52d8ec87d7b2828bf8b451a",
+        "source": "build/tests/ui-alignment-48/reference-challenge.jpg"
+      },
+      "native": {
+        "url": "images/challenge-native.png",
+        "sha256": "8fc7ccc514668f953cc70129081a91aff3c4bba796073584a1682a8f77a7f97c",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-daily.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "weekly",
+      "label": "Задания Все три недельных и первые шаги",
+      "game": "valorant",
+      "reference": {
+        "url": "images/weekly-reference.jpg",
+        "sha256": "83559db699317878985dd48575ea44c44b11a9b1e8965dab5b14e22579a06ba5",
+        "source": "build/tests/ui-alignment-48/reference-weekly.jpg"
+      },
+      "native": {
+        "url": "images/weekly-native.png",
+        "sha256": "fa7329c18fe6aa19549dccd95af49a998348bb5b0e467c5b013bd18b20d93fb2",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-weekly.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "onboarding",
+      "label": "Первое занятие Короткая проба без начислений",
+      "game": "valorant",
+      "reference": {
+        "url": "images/onboarding-reference.jpg",
+        "sha256": "975db5fdb7c975abf1a77615346ed3eb437030d65e229f76722ef00790125d82",
+        "source": "build/tests/ui-alignment-48/reference-onboarding.jpg"
+      },
+      "native": {
+        "url": "images/onboarding-native.png",
+        "sha256": "777a8a223f6abb2855e0836999787d3a338bf1f6206447f160e2658bd8c75d8a",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-onboarding.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "help",
+      "label": "Помощь Три блока слева и пояснение справа",
+      "game": "valorant",
+      "reference": {
+        "url": "images/help-reference.jpg",
+        "sha256": "c7cac038d06250ce03b076d008d9e3aa1a3bfb15cf2d428174530505e1ccc16c",
+        "source": "build/tests/ui-alignment-48/reference-help.jpg"
+      },
+      "native": {
+        "url": "images/help-native.png",
+        "sha256": "f36daa3afd3911bd3f1d029a9253e970e5c1e3351cd3faa3ddb469d7efbc6ad8",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-help.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "rating",
+      "label": "Рейтинг Калибровка в процессе",
+      "game": "valorant",
+      "reference": {
+        "url": "images/rating-reference.jpg",
+        "sha256": "a2d0f64d5860f26653a0ce053e1e6d04198025cf839db5fefbb4fc522749cd8a",
+        "source": "build/tests/ui-alignment-48/reference-rating.jpg"
+      },
+      "native": {
+        "url": "images/rating-native.png",
+        "sha256": "a518960eba6b84cde82f307b600c66f732ef0dfc0e3a76adf48ab550edb928d4",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-rating.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "calibration-new",
+      "label": "Начало калибровки 0 из 10 матчей",
+      "game": "valorant",
+      "reference": {
+        "url": "images/calibration-new-reference.jpg",
+        "sha256": "b52ae04afb8709a73e52bceebd95854c40d8af447cfac2bd51ddf37c7c448f3e",
+        "source": "build/tests/ui-alignment-48/reference-calibration-new.jpg"
+      },
+      "native": {
+        "url": "images/calibration-new-native.png",
+        "sha256": "0df31aedc4ac004bf0c1535275ee8c1ad02e38ebca6f80a6979d592fdbc0fee1",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-calibration.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "calibration-final",
+      "label": "Десятая карточка Окончательный ранг",
+      "game": "valorant",
+      "reference": {
+        "url": "images/calibration-final-reference.jpg",
+        "sha256": "7472f8b11ecd1f094d3d283d36b5a46e4a310b059a8b8ffd960b49f9a8765ee1",
+        "source": "build/tests/ui-alignment-48/reference-calibration-final.jpg"
+      },
+      "native": {
+        "url": "images/calibration-final-native.png",
+        "sha256": "e80055043dc6c60f3bd667d05631611e8220aa0a77d524a9437dc94c844389ba",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-calibration-10-presentation.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "calibrated",
+      "label": "Полученный ранг RR и путь к следующей ступени",
+      "game": "valorant",
+      "reference": {
+        "url": "images/calibrated-reference.jpg",
+        "sha256": "a5962c040c2c0f5e1030041d371b17f6cb5b429309469001f944216c7e3f1cbd",
+        "source": "build/tests/ui-alignment-48/reference-calibrated.jpg"
+      },
+      "native": {
+        "url": "images/calibrated-native.png",
+        "sha256": "a4e643dfb8627102faeddd0a21a65efc2ce2f8618b75dc5f146574614b71b13c",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-calibrated-presentation.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "rank-icons",
+      "label": "Все ранги D–S++ Буквы, плюсы и три степени огня",
+      "game": "valorant",
+      "reference": {
+        "url": "images/rank-icons-reference.jpg",
+        "sha256": "9765dee24f722e6e360982377917f17a6e3a5d5195b022c23b2d298c73978214",
+        "source": "build/tests/ui-alignment-48/reference-rank-icons.jpg"
+      },
+      "native": {
+        "url": "images/rank-icons-native.png",
+        "sha256": "290af6f609e4a673f85a40f3c997fa87150fe3911b6593dadd49ffcac155ccbd",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-rank-ladder-modal.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "recalibrate",
+      "label": "Перекалибровка Подтверждение и интервал 90 дней",
+      "game": "valorant",
+      "reference": {
+        "url": "images/recalibrate-reference.jpg",
+        "sha256": "3218e7e15fd66324360c8c547266619282c0f78d86a30d8be7f70967eedc4d98",
+        "source": "build/tests/ui-alignment-48/reference-recalibrate.jpg"
+      },
+      "native": {
+        "url": "images/recalibrate-native.png",
+        "sha256": "f61b8393002513c7493137b424ba25cb68a6102e13aabcc161be45b01bb162a4",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-recalibrate-confirm-presentation.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "recalibrate-wait",
+      "label": "Перекалибровка недоступна Дата следующего запуска",
+      "game": "valorant",
+      "reference": {
+        "url": "images/recalibrate-wait-reference.jpg",
+        "sha256": "c053bccefed1e6bb97a0f9c2b072cb0dd1e01d1246ae898103997144daf1f26c",
+        "source": "build/tests/ui-alignment-48/reference-recalibrate-wait.jpg"
+      },
+      "native": {
+        "url": "images/recalibrate-wait-native.png",
+        "sha256": "707fdeade9ebc43e0dbd8dee62dd1a48d29e8ba897e48852c29b889f7b8b095b",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-recalibrate-wait-presentation.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "match-flow",
+      "label": "Матч целиком Матч найден, загрузка, раунды и результат",
+      "game": "valorant",
+      "reference": {
+        "url": "images/match-flow-reference.jpg",
+        "sha256": "ec7d20dcef05615ec0276caf5a8cfb90b4c43398b7b5e4005c0ddf9019a74dff",
+        "source": "build/tests/ui-alignment-48/reference-match-flow.jpg"
+      },
+      "native": {
+        "url": "images/match-flow-native.png",
+        "sha256": "f334ef9f5f73b7c1ba57bbe5dbfa7d07a0deee9c08fed289fac4acc3391bfdbb",
+        "source": "build/tests/18aa941166ce4c718ec474426baf89b8/cases/match_reference_visual/appdata/AIMFLASH_TESTS/18aa941166ce4c718ec474426baf89b8/match-reference/valorant-match-found-presentation.png"
+      },
+      "receipt": "18aa941166ce4c718ec474426baf89b8",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "queue",
+      "label": "Поиск матча Регион, пинг и отмена",
+      "game": "valorant",
+      "reference": {
+        "url": "images/queue-reference.jpg",
+        "sha256": "bfbc21769f9bcf6f24a88113f8dd1670ec6808cfb23448f7d2e99763b1a9f713",
+        "source": "build/tests/ui-alignment-48/reference-queue.jpg"
+      },
+      "native": {
+        "url": "images/queue-native.png",
+        "sha256": "13b8131442f58fc84fd616dffa07b620aa024ce0d97edfe15fc5f07f156b499b",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-queue-hub-presentation.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "warmup",
+      "label": "Бесконечная разминка Поиск продолжается",
+      "game": "valorant",
+      "reference": {
+        "url": "images/warmup-reference.jpg",
+        "sha256": "5f1958cdf7e72460e98f89b0acfdef752a69c9aaf25d98e4513fb0894b561c27",
+        "source": "build/tests/ui-alignment-48/reference-warmup.jpg"
+      },
+      "native": {
+        "url": "images/warmup-native.png",
+        "sha256": "dfa316a5f9785dfbb3c91346d11a0a75f57d4c57397f5887e65c87e541035dfb",
+        "source": "build/tests/82732b19f3eb4f198f5b9959560a9254/cases/steam_automatic_native/appdata/AIMFLASH_TESTS/82732b19f3eb4f198f5b9959560a9254/automatic-match/valorant-1920-warmup.png"
+      },
+      "receipt": "82732b19f3eb4f198f5b9959560a9254",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "stop-search",
+      "label": "Переход в тренировку Подтверждение остановки поиска",
+      "game": "valorant",
+      "reference": {
+        "url": "images/stop-search-reference.jpg",
+        "sha256": "709b1dd66ef47b597268c355301d0a85c4fe778d3f5ab0974baa493dcec26ab5",
+        "source": "build/tests/ui-alignment-48/reference-stop-search.jpg"
+      },
+      "native": {
+        "url": "images/stop-search-native.png",
+        "sha256": "62e1a656ea75d0aef8ef7c0910d1752e4014adb91f195f72463a11e08b5b2b8a",
+        "source": "build/tests/82732b19f3eb4f198f5b9959560a9254/cases/steam_automatic_native/appdata/AIMFLASH_TESTS/82732b19f3eb4f198f5b9959560a9254/automatic-match/valorant-1920-confirmation.png"
+      },
+      "receipt": "82732b19f3eb4f198f5b9959560a9254",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "duel",
+      "label": "Дуэль Общий поиск и отдельное приглашение другу",
+      "game": "valorant",
+      "reference": {
+        "url": "images/duel-reference.jpg",
+        "sha256": "ecbd7bea6748240dd5ff690076831e1d75d14f02508f697faa80780d5866d5cc",
+        "source": "build/tests/ui-alignment-48/reference-duel.jpg"
+      },
+      "native": {
+        "url": "images/duel-native.png",
+        "sha256": "239ed21e70238163f99bd082483f73d14f66aacff7011bc45cc386dfcd109b82",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-duel.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "friends",
+      "label": "Steam Friends Профиль, чат, дуэль и удаление",
+      "game": "valorant",
+      "reference": {
+        "url": "images/friends-reference.jpg",
+        "sha256": "74b044c11cb159d60ccad16fd39dc5061ec9efccf66d2db06ff27f2b09fe0182",
+        "source": "build/tests/ui-alignment-48/reference-friends.jpg"
+      },
+      "native": {
+        "url": "images/friends-native.png",
+        "sha256": "fa7b45de7ebb774ee710012177e33771e6eba231a8cf9b8f87a0e1802743b936",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-social-actions-ready-presentation.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "invite-in",
+      "label": "Входящее приглашение Согласие перед входом",
+      "game": "valorant",
+      "reference": {
+        "url": "images/invite-in-reference.jpg",
+        "sha256": "b5ebe622ae325788d3bc4dfcf6c409d2fabb221ef7be9ff9a43d0b1e68d58107",
+        "source": "build/tests/ui-alignment-48/reference-invite-in.jpg"
+      },
+      "native": {
+        "url": "images/invite-in-native.png",
+        "sha256": "6874cbfcbefece1639e05ec5c14cb95bb3b320bd6b48cbf426540ce6d93587a2",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-invite-in-presentation.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "invite-other",
+      "label": "Другая игра Недоступная кнопка дуэли",
+      "game": "valorant",
+      "reference": {
+        "url": "images/invite-other-reference.jpg",
+        "sha256": "709c07c086a81e6c1740785e18631e6e5f6b258bc43c495825eb660ac74b295e",
+        "source": "build/tests/ui-alignment-48/reference-invite-other.jpg"
+      },
+      "native": {
+        "url": "images/invite-other-native.png",
+        "sha256": "d9d40def1c182b2ba8f800704b4dd86e05d238b476ec6419b54aaf604f03f8e7",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-social-actions-other-game-presentation.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "invite-out",
+      "label": "Приглашение отправлено Ожидание и отмена",
+      "game": "valorant",
+      "reference": {
+        "url": "images/invite-out-reference.jpg",
+        "sha256": "3b45f21019f17fe29216b9497b052802e51cf3a1e223678c4d334333e6b0aed0",
+        "source": "build/tests/ui-alignment-48/reference-invite-out.jpg"
+      },
+      "native": {
+        "url": "images/invite-out-native.png",
+        "sha256": "c93671a585a92d0e1bda37083de7e51ae41ed45e0aed0f1b9d0cc8468222580e",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-duel-entry-waiting.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "match-loading",
+      "label": "Загрузка матча Готовность обоих игроков",
+      "game": "valorant",
+      "reference": {
+        "url": "images/match-loading-reference.jpg",
+        "sha256": "6ed5cf977bc413faf0c546faa33e16eaafe8f6b159937d496c5018655a30852d",
+        "source": "build/tests/ui-alignment-48/reference-match-loading.jpg"
+      },
+      "native": {
+        "url": "images/match-loading-native.png",
+        "sha256": "be64792e88c984224437948b2cc588569faf724e7cfb6254bf6623e9011af539",
+        "source": "build/tests/18aa941166ce4c718ec474426baf89b8/cases/match_reference_visual/appdata/AIMFLASH_TESTS/18aa941166ce4c718ec474426baf89b8/match-reference/valorant-match-loading-ranks-presentation.png"
+      },
+      "receipt": "18aa941166ce4c718ec474426baf89b8",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "match-first",
+      "label": "Первый раунд Подготовка 10 секунд",
+      "game": "valorant",
+      "reference": {
+        "url": "images/match-first-reference.jpg",
+        "sha256": "7183774f943405713d7a929df5f44b61a0787d336d854f752266e5e7460e32c3",
+        "source": "build/tests/ui-alignment-48/reference-match-first.jpg"
+      },
+      "native": {
+        "url": "images/match-first-native.png",
+        "sha256": "80374b0237ae0506f8e1f4ab7b013c8b37863e39943c280fb64308c2778118b8",
+        "source": "build/tests/18aa941166ce4c718ec474426baf89b8/cases/match_reference_visual/appdata/AIMFLASH_TESTS/18aa941166ce4c718ec474426baf89b8/match-reference/valorant-match-first.png"
+      },
+      "receipt": "18aa941166ce4c718ec474426baf89b8",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "match-next",
+      "label": "Следующий раунд Подготовка 5 секунд",
+      "game": "valorant",
+      "reference": {
+        "url": "images/match-next-reference.jpg",
+        "sha256": "50daa1c0dec1215d09a00a5b49ec8266cdc263df124634c9887c3b1ea1ff4c00",
+        "source": "build/tests/ui-alignment-48/reference-match-next.jpg"
+      },
+      "native": {
+        "url": "images/match-next-native.png",
+        "sha256": "53c8eee71eed090cebd2ec0be73ef181109a56013e27006302aaf167c36a4fd1",
+        "source": "build/tests/18aa941166ce4c718ec474426baf89b8/cases/match_reference_visual/appdata/AIMFLASH_TESTS/18aa941166ce4c718ec474426baf89b8/match-reference/valorant-match-next.png"
+      },
+      "receipt": "18aa941166ce4c718ec474426baf89b8",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "round-win",
+      "label": "Победа в раунде Итог на 5 секунд",
+      "game": "valorant",
+      "reference": {
+        "url": "images/round-win-reference.jpg",
+        "sha256": "88e8c5eb03d2afea0dc62dfc2c39d9b4fda153cab9660f71af6093d6f8593b3c",
+        "source": "build/tests/ui-alignment-48/reference-round-win.jpg"
+      },
+      "native": {
+        "url": "images/round-win-native.png",
+        "sha256": "9adb52ab471f94bcd431598ca5f0a8ffc7176878bfaaf8b9c401d1218a2494b7",
+        "source": "build/tests/e72b077dcb854e41bfc7db060e09b3e0/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/e72b077dcb854e41bfc7db060e09b3e0/match-outcomes/valorant-round-win.png"
+      },
+      "receipt": "e72b077dcb854e41bfc7db060e09b3e0",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "round-loss",
+      "label": "Поражение в раунде Итог на 5 секунд",
+      "game": "valorant",
+      "reference": {
+        "url": "images/round-loss-reference.jpg",
+        "sha256": "0c6519ccaf523fc7e6a31363d3241df4c91ed665094468bddd29cefbce649113",
+        "source": "build/tests/ui-alignment-48/reference-round-loss.jpg"
+      },
+      "native": {
+        "url": "images/round-loss-native.png",
+        "sha256": "3959d3f30732fd18db035578cb802cb631b375aef1b94d12c3bea5115ed92ff9",
+        "source": "build/tests/e72b077dcb854e41bfc7db060e09b3e0/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/e72b077dcb854e41bfc7db060e09b3e0/match-outcomes/valorant-round-loss.png"
+      },
+      "receipt": "e72b077dcb854e41bfc7db060e09b3e0",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "round-draw",
+      "label": "Ничья в раунде Равный результат",
+      "game": "valorant",
+      "reference": {
+        "url": "images/round-draw-reference.jpg",
+        "sha256": "c488c43e77b8c00e65a409e1615739a27dc024219a95017bf6e3c21914e64e47",
+        "source": "build/tests/ui-alignment-48/reference-round-draw.jpg"
+      },
+      "native": {
+        "url": "images/round-draw-native.png",
+        "sha256": "e3b82e8b9f1e5031b5d534b64ac5bf6d28c407b8e72781f7ba7e42a76fd4285d",
+        "source": "build/tests/18aa941166ce4c718ec474426baf89b8/cases/match_reference_visual/appdata/AIMFLASH_TESTS/18aa941166ce4c718ec474426baf89b8/match-reference/valorant-round-draw.png"
+      },
+      "receipt": "18aa941166ce4c718ec474426baf89b8",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "match-win",
+      "label": "Итог рейтинга Победа, RR и статистика",
+      "game": "valorant",
+      "reference": {
+        "url": "images/match-win-reference.jpg",
+        "sha256": "f011b0583fd24dacc6c59e5c1992d1579d9cf6419bdb49ccda4245748a8d212b",
+        "source": "build/tests/ui-alignment-48/reference-match-win.jpg"
+      },
+      "native": {
+        "url": "images/match-win-native.png",
+        "sha256": "39f314d5e67619af3bca08969e604dbfcfe81409c53f57cbaa9772143ad758ef",
+        "source": "build/tests/e72b077dcb854e41bfc7db060e09b3e0/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/e72b077dcb854e41bfc7db060e09b3e0/match-outcomes/valorant-ranked-win-presentation.png"
+      },
+      "receipt": "e72b077dcb854e41bfc7db060e09b3e0",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "match-loss",
+      "label": "Поражение в матче Рейтинг и следующий шаг",
+      "game": "valorant",
+      "reference": {
+        "url": "images/match-loss-reference.jpg",
+        "sha256": "bd3010b3986a14d69c00afbe0f9e1545f07f226ae3c7026fa9ade28d4c7f0235",
+        "source": "build/tests/ui-alignment-48/reference-match-loss.jpg"
+      },
+      "native": {
+        "url": "images/match-loss-native.png",
+        "sha256": "ec0b21c542a58cc5180d6959c07f77840689d5dde06e1b4056512f686275fe56",
+        "source": "build/tests/e72b077dcb854e41bfc7db060e09b3e0/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/e72b077dcb854e41bfc7db060e09b3e0/match-outcomes/valorant-ranked-loss-presentation.png"
+      },
+      "receipt": "e72b077dcb854e41bfc7db060e09b3e0",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "match-draw",
+      "label": "Ничья в матче 0 видимого RR",
+      "game": "valorant",
+      "reference": {
+        "url": "images/match-draw-reference.jpg",
+        "sha256": "497c1f4d6cbb80601e677f757ad92cb86efd64764427df9a689cd03383998448",
+        "source": "build/tests/ui-alignment-48/reference-match-draw.jpg"
+      },
+      "native": {
+        "url": "images/match-draw-native.png",
+        "sha256": "61584e6976de9c66eab866a103bb3a7192aceccfa3cb2fdbe115a9f84c4aaea9",
+        "source": "build/tests/e72b077dcb854e41bfc7db060e09b3e0/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/e72b077dcb854e41bfc7db060e09b3e0/match-outcomes/valorant-confirmed-draw.png"
+      },
+      "receipt": "e72b077dcb854e41bfc7db060e09b3e0",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "match-void",
+      "label": "Матч не засчитан Без изменения ранга",
+      "game": "valorant",
+      "reference": {
+        "url": "images/match-void-reference.jpg",
+        "sha256": "1120109cd4c4489dc6935476a9c043a969e0f4f9af39a9d57a1bf46a7cb93d72",
+        "source": "build/tests/ui-alignment-48/reference-match-void.jpg"
+      },
+      "native": {
+        "url": "images/match-void-native.png",
+        "sha256": "4bdbc1073e02d0ab0d85008e0dec9c44a6d34d17542b3d9dcda8059610b80253",
+        "source": "build/tests/e72b077dcb854e41bfc7db060e09b3e0/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/e72b077dcb854e41bfc7db060e09b3e0/match-outcomes/valorant-technical-abort.png"
+      },
+      "receipt": "e72b077dcb854e41bfc7db060e09b3e0",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "disconnect",
+      "label": "Потеря соединения Состояние ожидания и безопасный выход",
+      "game": "valorant",
+      "reference": {
+        "url": "images/disconnect-reference.jpg",
+        "sha256": "52f797c0731ed4412f1c2b48cc3ea2e82d7d60d177fa9b4c262343a4a56f33cf",
+        "source": "build/tests/ui-alignment-48/reference-disconnect.jpg"
+      },
+      "native": {
+        "url": "images/disconnect-native.png",
+        "sha256": "80e6b6e624820f95efd89a60892e406374aaca41afd93927003e5ad4a8f4e0e0",
+        "source": "build/tests/18aa941166ce4c718ec474426baf89b8/cases/match_reference_visual/appdata/AIMFLASH_TESTS/18aa941166ce4c718ec474426baf89b8/match-reference/valorant-disconnect-presentation.png"
+      },
+      "receipt": "18aa941166ce4c718ec474426baf89b8",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Показ окна authority_hold; не доказательство настоящего обрыва Steam-соединения."
+    },
+    {
+      "id": "duel-result",
+      "label": "Итог дуэли с другом Статистика без RR",
+      "game": "valorant",
+      "reference": {
+        "url": "images/duel-result-reference.jpg",
+        "sha256": "ebe2300ca43a83d31c5f8d53666a8a49e857da43ffb95338f5f51ce8ac357d3a",
+        "source": "build/tests/ui-alignment-48/reference-duel-result.jpg"
+      },
+      "native": {
+        "url": "images/duel-result-native.png",
+        "sha256": "31b94fc7193f7462319e3f9ee4c0b86849516ba14c7211a552ae08a60cdbb563",
+        "source": "build/tests/18aa941166ce4c718ec474426baf89b8/cases/match_reference_visual/appdata/AIMFLASH_TESTS/18aa941166ce4c718ec474426baf89b8/match-reference/valorant-duel-result.png"
+      },
+      "receipt": "18aa941166ce4c718ec474426baf89b8",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "unranked-result",
+      "label": "Итог обычной дуэли Без RR, повтор общего поиска",
+      "game": "valorant",
+      "reference": {
+        "url": "images/unranked-result-reference.jpg",
+        "sha256": "8727940b70086512dcf560a66a759d435d610a97ce3785e76ef1f3762ae4bd70",
+        "source": "build/tests/ui-alignment-48/reference-unranked-result.jpg"
+      },
+      "native": {
+        "url": "images/unranked-result-native.png",
+        "sha256": "d183a0326f1b11635822069884f41d1224bef12c42f4a34242c7b0ee7f1aa876",
+        "source": "build/tests/e72b077dcb854e41bfc7db060e09b3e0/cases/match_outcomes_native/appdata/AIMFLASH_TESTS/e72b077dcb854e41bfc7db060e09b3e0/match-outcomes/valorant-unranked-win.png"
+      },
+      "receipt": "e72b077dcb854e41bfc7db060e09b3e0",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "rematch",
+      "label": "Реванш Согласие, отказ и ожидание друга",
+      "game": "valorant",
+      "reference": {
+        "url": "images/rematch-reference.jpg",
+        "sha256": "9fcc117e07a77e5c205182a8b3dca3bbef1bb62e0e5e3f9a84b6362245c0fad9",
+        "source": "build/tests/ui-alignment-48/reference-rematch.jpg"
+      },
+      "native": {
+        "url": "images/rematch-native.png",
+        "sha256": "1db710c3f076b521471018efde7da6749cba20c804041fc0fe6edb5d7b61fe3e",
+        "source": "build/tests/18aa941166ce4c718ec474426baf89b8/cases/match_reference_visual/appdata/AIMFLASH_TESTS/18aa941166ce4c718ec474426baf89b8/match-reference/valorant-rematch.png"
+      },
+      "receipt": "18aa941166ce4c718ec474426baf89b8",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта. Изолированный компонент матча/тренировки над тестовой ареной, без общей шапки меню. HUD не дублируется на итогах."
+    },
+    {
+      "id": "match-history",
+      "label": "Карточка матча Раунды и подробные показатели",
+      "game": "valorant",
+      "reference": {
+        "url": "images/match-history-reference.jpg",
+        "sha256": "5d91076c0c5d6165bcdc3dc613d7b064891740ecb0ca07ad59074b02e42f9593",
+        "source": "build/tests/ui-alignment-48/reference-match-history.jpg"
+      },
+      "native": {
+        "url": "images/match-history-native-earlier.png",
+        "sha256": "8272a1b3bd0891de37c3fd458f0e1bee827efab0dcb0185e156f0dea671a6a61",
+        "source": "build/tests/3cce2750eb514be6b324d3048c946199/cases/ranked_history_native/appdata/AIMFLASH_TESTS/3cce2750eb514be6b324d3048c946199/ranked-history/ru-1920-rounds.png"
+      },
+      "status": "Прежний кадр — нужна пересъёмка",
+      "note": "Историческое свидетельство. Текущее визуальное соответствие этим кадром не принято."
+    },
+    {
+      "id": "profile",
+      "label": "Профиль Общий XP и сводка выбранного сезона",
+      "game": "valorant",
+      "reference": {
+        "url": "images/profile-reference.jpg",
+        "sha256": "4e2056c6e0797dd5430764d44111e1d5a7dc30aeeae2924d26896e5c6e321e1b",
+        "source": "build/tests/ui-alignment-48/reference-profile.jpg"
+      },
+      "native": {
+        "url": "images/profile-native.png",
+        "sha256": "e4b5c34887a77f49ce600c5b02366f90c9a3b87cbcd85b4716276f708bf8fbe5",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-profile.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "statistics",
+      "label": "Статистика Графики, история и условия тренировки",
+      "game": "valorant",
+      "reference": {
+        "url": "images/statistics-reference.jpg",
+        "sha256": "b9168ca7674adf85ca614a0988e6b1bb38693114cb60e46ccd1f4f492a01f7ad",
+        "source": "build/tests/ui-alignment-48/reference-statistics.jpg"
+      },
+      "native": {
+        "url": "images/statistics-native.png",
+        "sha256": "1b41b2f45b3bd0e5fbf507e9e277ad4376247d45783b2014260c51b0dc9da9a2",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-detailed-statistics.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "result-saved",
+      "label": "Сохранённая история Просмотр прежнего результата",
+      "game": "valorant",
+      "reference": {
+        "url": "images/result-saved-reference.jpg",
+        "sha256": "daec25231d3117282f35cdc7f51966387531c4b5f012b6709c19b79dafdf92b1",
+        "source": "build/tests/ui-alignment-48/reference-result-saved.jpg"
+      },
+      "native": {
+        "url": "images/result-saved-native.png",
+        "sha256": "7484161a376c75394d78423a4b8d5afcad43146a0163fed1221e38693f4f0745",
+        "source": "build/tests/5c0432660f4344d9b54b5f23094ab266/runtime/appdata/AIMFLASH_TESTS/5c0432660f4344d9b54b5f23094ab266-ranked/persisted-results/saved-1920-ru.png"
+      },
+      "receipt": "5c0432660f4344d9b54b5f23094ab266",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "result-partial",
+      "label": "Сравнения недоступны Метрики без ложных нулей",
+      "game": "valorant",
+      "reference": {
+        "url": "images/result-partial-reference.jpg",
+        "sha256": "17e31b266362ac85b2ddf6dd214e98f5dd8be2a80c29f9e6924447c89ba91aa3",
+        "source": "build/tests/ui-alignment-48/reference-result-partial.jpg"
+      },
+      "native": {
+        "url": "images/result-partial-native.png",
+        "sha256": "aa4fbe4fd46083a6133dfbf3f5a8fd36e18e8dc7f93354415411d286f171dc0b",
+        "source": "build/tests/5c0432660f4344d9b54b5f23094ab266/runtime/appdata/AIMFLASH_TESTS/5c0432660f4344d9b54b5f23094ab266-ranked/persisted-results/unavailable-1920-ru.png"
+      },
+      "receipt": "5c0432660f4344d9b54b5f23094ab266",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "leaderboard",
+      "label": "Рейтинг S++ Только 1000 лучших",
+      "game": "valorant",
+      "reference": {
+        "url": "images/leaderboard-reference.jpg",
+        "sha256": "d484b3f97ae43376f458cd3106c0bfb3df65d361570209da9b3428d43ee6b0f3",
+        "source": "build/tests/ui-alignment-48/reference-leaderboard.jpg"
+      },
+      "native": {
+        "url": "images/leaderboard-native.png",
+        "sha256": "c1ca732f49c43b8be78ad2967ab5da8de43d0ae08934c3954525cc44e69805ae",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-leaderboard-fixture-rows.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "total-score",
+      "label": "Общий счёт Отдельная таблица выбранной игры",
+      "game": "valorant",
+      "reference": {
+        "url": "images/total-score-reference.jpg",
+        "sha256": "5708c692392a8fb6822680a03e3263331e86b3d8887226a16e1d1b62b1107e31",
+        "source": "build/tests/ui-alignment-48/reference-total-score.jpg"
+      },
+      "native": {
+        "url": "images/total-score-native.png",
+        "sha256": "a282a82abd10b6aacc151107d27cd3c7234aab3d22be5f5c8c9faaad4cb24b98",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-total-score-fixture-rows.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "s1",
+      "label": "Архив сезона 1 Старые показатели только для просмотра",
+      "game": "valorant",
+      "reference": {
+        "url": "images/s1-reference.jpg",
+        "sha256": "6fb4007d712d11da0638172778a857a547814fdf9d4e1f44b28bb5377818a80c",
+        "source": "build/tests/ui-alignment-48/reference-s1.jpg"
+      },
+      "native": {
+        "url": "images/s1-native.png",
+        "sha256": "557801de681f5374b2d034d027346e0c5cf6436bda057b3a1fef561b4771d59d",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-profile-s1.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "s1-cs2",
+      "label": "CS2 и архив S1 Явно недоступный архив",
+      "game": "cs2",
+      "reference": {
+        "url": "images/s1-cs2-reference.jpg",
+        "sha256": "019ae76c069210a97de4c670979eb52dddad7ae34c1ec30f72c11dc863d7eafd",
+        "source": "build/tests/ui-alignment-48/reference-s1-cs2.jpg"
+      },
+      "native": {
+        "url": "images/s1-cs2-native.png",
+        "sha256": "60bd2c45ed4fc876f01e6d7764b6b02210400db49509b564da9d24c46ea7b244",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-profile.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "collections",
+      "label": "Инвентарь Эксклюзивные значок и рамка S1",
+      "game": "valorant",
+      "reference": {
+        "url": "images/collections-reference.jpg",
+        "sha256": "d9d49b0957ae2d56620dfba1828caf1228fce6098bb75620e70da425cd3c2e69",
+        "source": "build/tests/ui-alignment-48/reference-collections.jpg"
+      },
+      "native": {
+        "url": "images/collections-native.png",
+        "sha256": "bfe1cba24ad8a17b7ba3aa3d21c49b556a5e97b570dc42d05526a9c0fb9c4ac9",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-inventory-equipped-presentation.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "achievements",
+      "label": "Достижения Открытые и ещё не полученные",
+      "game": "valorant",
+      "reference": {
+        "url": "images/achievements-reference.jpg",
+        "sha256": "3af154ea72ea90505364bd599df4211e62dec4384c15a29b4e05a3cabafe7257",
+        "source": "build/tests/ui-alignment-48/reference-achievements.jpg"
+      },
+      "native": {
+        "url": "images/achievements-native.png",
+        "sha256": "d743688de45e8351a44a35fbf34776683112955c4ea3da16d99d908c517823dd",
+        "source": "build/tests/7c2dbeda62534f938ce6b6888323d3c9/AIMFLASH_TESTS/7c2dbeda62534f938ce6b6888323d3c9/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-achievements-mixed-presentation.png"
+      },
+      "receipt": "7c2dbeda62534f938ce6b6888323d3c9",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "fresh",
+      "label": "Новый аккаунт Пустой прогресс и первые шаги",
+      "game": "valorant",
+      "reference": {
+        "url": "images/fresh-reference.jpg",
+        "sha256": "faf892b2ea9237e769e6526e5570169f85157e199efc09eb07c9eb172ed5b5e0",
+        "source": "build/tests/ui-alignment-48/reference-fresh.jpg"
+      },
+      "native": {
+        "url": "images/fresh-native-earlier.png",
+        "sha256": "63d286c5e3aa8102da86121e8754ec878b705d3c9fd38eeac3de92a8188ff688",
+        "source": "build/tests/147481eb7f7a4912a0b90f66fa17d892/AIMFLASH_TESTS/147481eb7f7a4912a0b90f66fa17d892/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-fresh-home.png"
+      },
+      "status": "Прежний кадр — нужна пересъёмка",
+      "note": "Историческое свидетельство. Текущее визуальное соответствие этим кадром не принято."
+    },
+    {
+      "id": "season-empty",
+      "label": "Пустой сезон 2 Без подмешивания старых результатов",
+      "game": "valorant",
+      "reference": {
+        "url": "images/season-empty-reference.jpg",
+        "sha256": "1d55a6ac9bd255e0cdece6e49aeb91e45ffcd72f5141ec1cc10a5880fe48f668",
+        "source": "build/tests/ui-alignment-48/reference-season-empty.jpg"
+      },
+      "native": {
+        "url": "images/season-empty-native.png",
+        "sha256": "e4b5c34887a77f49ce600c5b02366f90c9a3b87cbcd85b4716276f708bf8fbe5",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-profile.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "settings-interface",
+      "label": "Общие Язык, сеть, FPS/пинг и обучение",
+      "game": "valorant",
+      "reference": {
+        "url": "images/settings-interface-reference.jpg",
+        "sha256": "62ca922462aedde841f379533acc092c9d35d2145b37e1f48fce02e24ce54d2a",
+        "source": "build/tests/ui-alignment-48/reference-settings-interface.jpg"
+      },
+      "native": {
+        "url": "images/settings-interface-native.png",
+        "sha256": "641e15c78eed2678141ac6faebcd454e78d4ffae64f5ec044d6756fe31f503be",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-0.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "settings-mouse",
+      "label": "Мышь Чувствительность, DPI и конвертер",
+      "game": "valorant",
+      "reference": {
+        "url": "images/settings-mouse-reference.jpg",
+        "sha256": "e977a286c559935e340c91e8e831a10746afb8aa77d14cb756a637c7081f8f71",
+        "source": "build/tests/ui-alignment-48/reference-settings-mouse.jpg"
+      },
+      "native": {
+        "url": "images/settings-mouse-native.png",
+        "sha256": "9af7f7aa1732e1d3ea5fcceb2702ed2cfb8b05b0006f6488375aac83ef71e7db",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-1.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "settings-crosshair",
+      "label": "Прицел Профили, цвет, импорт VAL/CS2",
+      "game": "valorant",
+      "reference": {
+        "url": "images/settings-crosshair-reference.jpg",
+        "sha256": "d590f9444fb93c1befed0ff21c5cf3d71cb2a556a32ee3c005a84a613995d325",
+        "source": "build/tests/ui-alignment-48/reference-settings-crosshair.jpg"
+      },
+      "native": {
+        "url": "images/settings-crosshair-native.png",
+        "sha256": "322e546f4947ea849f083f6e9941534b8ff9db7b35b62c39649271d7299054ab",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-2.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "settings-display",
+      "label": "Экран Разрешение, графика и лимиты FPS",
+      "game": "valorant",
+      "reference": {
+        "url": "images/settings-display-reference.jpg",
+        "sha256": "86c8b95f5d502427e080293621feca9fd951d0495a01c007f9680e051225d9e9",
+        "source": "build/tests/ui-alignment-48/reference-settings-display.jpg"
+      },
+      "native": {
+        "url": "images/settings-display-native.png",
+        "sha256": "496f0460a501cf113bd72e1eebaf91cfd08089d970e3f431039d559062c3b4c8",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-3.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "settings-audio",
+      "label": "Звук Громкость, эффекты и прослушивание",
+      "game": "valorant",
+      "reference": {
+        "url": "images/settings-audio-reference.jpg",
+        "sha256": "4f1f7c2b906aff4d91441dc55bac77b3e071796d1256c1b0431d5c165e028f62",
+        "source": "build/tests/ui-alignment-48/reference-settings-audio.jpg"
+      },
+      "native": {
+        "url": "images/settings-audio-native.png",
+        "sha256": "a87a15cce8a55918fb0f2b0cd6c584cdead6d67dabdad820d424f990fd68d3ab",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-4.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "settings-visual",
+      "label": "Оформление Мишени, карта, светлая/тёмная тема",
+      "game": "valorant",
+      "reference": {
+        "url": "images/settings-visual-reference.jpg",
+        "sha256": "78fb63c97a17e38602d563a32ec720102a3676a030c954d1fc0a982ca7b6d409",
+        "source": "build/tests/ui-alignment-48/reference-settings-visual.jpg"
+      },
+      "native": {
+        "url": "images/settings-visual-native.png",
+        "sha256": "02f4ab5c6f878dcbd51743cc8a75100557d2ffbf639f49fc3748a63439bcf60d",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-settings-5.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "arena-light",
+      "label": "Светлая арена Планета, неон и светлая подача",
+      "game": "valorant",
+      "reference": {
+        "url": "images/arena-light-reference.jpg",
+        "sha256": "7d2fda511fae6a6c61ab42203666ee36f719c6d4214a5753a0359b4f4425044e",
+        "source": "build/tests/ui-alignment-48/reference-arena-light.jpg"
+      },
+      "native": {
+        "url": "images/arena-light-native-earlier.png",
+        "sha256": "bd50fb23eca55c1d23c5178f8d2325516350340e506a58214a1910e0d5eda09f",
+        "source": "build/tests/2085b74e5b90490f97f7b943dfb55460/cases/arena_reference_native/appdata/AIMFLASH_TESTS/2085b74e5b90490f97f7b943dfb55460/game-visuals/valorant-arena-light.png"
+      },
+      "status": "Прежний кадр — нужна пересъёмка",
+      "note": "Историческое свидетельство. Текущее визуальное соответствие этим кадром не принято."
+    },
+    {
+      "id": "arena-dark",
+      "label": "Тёмная арена Те же игровые условия, другое освещение",
+      "game": "valorant",
+      "reference": {
+        "url": "images/arena-dark-reference.jpg",
+        "sha256": "d5cf113f2bf83a800123cfbdf40d9b1e98560c0a91f7eba285734dc1c22ad108",
+        "source": "build/tests/ui-alignment-48/reference-arena-dark.jpg"
+      },
+      "native": {
+        "url": "images/arena-dark-native-earlier.png",
+        "sha256": "564477a59e0d05c81dab3797addeb0bf0d2cb458c6ddd8fb50e0d47db4af97db",
+        "source": "build/tests/2085b74e5b90490f97f7b943dfb55460/cases/arena_reference_native/appdata/AIMFLASH_TESTS/2085b74e5b90490f97f7b943dfb55460/game-visuals/valorant-arena-dark.png"
+      },
+      "status": "Прежний кадр — нужна пересъёмка",
+      "note": "Историческое свидетельство. Текущее визуальное соответствие этим кадром не принято."
+    },
+    {
+      "id": "cs2-crosshair",
+      "label": "Прицел CS2 Отдельный код и настройки",
+      "game": "cs2",
+      "reference": {
+        "url": "images/cs2-crosshair-reference.jpg",
+        "sha256": "afa95e76a9024d1795ac13c42beec1ef9a2d2c1c55e711439af378f6c12cea7f",
+        "source": "build/tests/ui-alignment-48/reference-cs2-crosshair.jpg"
+      },
+      "native": {
+        "url": "images/cs2-crosshair-native.png",
+        "sha256": "b863a63f97644a9836801858646cfe95412438a9869766c7625d1c3a5d6a6e1a",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-settings-2.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "save-error",
+      "label": "Ошибка автосохранения Изменение не потеряно из формы",
+      "game": "valorant",
+      "reference": {
+        "url": "images/save-error-reference.jpg",
+        "sha256": "7bf78ffa2f9ea0c3714222e43a49b0825a84b594ef8458f4fef3cc1b125bbbee",
+        "source": "build/tests/ui-alignment-48/reference-save-error.jpg"
+      },
+      "native": {
+        "url": "images/save-error-native.png",
+        "sha256": "1047a2c0a4b1085a5c44cee6e88fc9c160593e33922683d2e122ef7fe2f6e90a",
+        "source": "build/tests/7679cf48a9ad4f5a98f7b8dec07b31e3/AIMFLASH_TESTS/7679cf48a9ad4f5a98f7b8dec07b31e3/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-save-error-presentation.png"
+      },
+      "receipt": "7679cf48a9ad4f5a98f7b8dec07b31e3",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "free",
+      "label": "Без Premium Точные ограничения доступа",
+      "game": "valorant",
+      "reference": {
+        "url": "images/free-reference.jpg",
+        "sha256": "ed44516b34ba189d67a5e4cc82cf6bd7f3ff8087a4bce4201a28f402b9fc4ada",
+        "source": "build/tests/ui-alignment-48/reference-free.jpg"
+      },
+      "native": {
+        "url": "images/free-native.png",
+        "sha256": "222ce795747ad36f9ce5bd6dadffd88b5aebf823f0db35699b90a1983386bcff",
+        "source": "build/tests/7679cf48a9ad4f5a98f7b8dec07b31e3/AIMFLASH_TESTS/7679cf48a9ad4f5a98f7b8dec07b31e3/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-free-settings.png"
+      },
+      "receipt": "7679cf48a9ad4f5a98f7b8dec07b31e3",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud и автосохранение Общие настройки и данные этого ПК",
+      "game": "valorant",
+      "reference": {
+        "url": "images/cloud-reference.jpg",
+        "sha256": "9afe7590b47958bdcc3ae04da139ec23d03913dfbe15ad273b0a5e131bb90902",
+        "source": "build/tests/ui-alignment-48/reference-cloud.jpg"
+      },
+      "native": {
+        "url": "images/cloud-native.png",
+        "sha256": "f4b528b879da4623a7b47fd6f4afd25edfebedc53ef83198334d677e226f6545",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-cloud-presentation.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "cloud-pending",
+      "label": "Синхронизация Не блокирует главное меню",
+      "game": "valorant",
+      "reference": {
+        "url": "images/cloud-pending-reference.jpg",
+        "sha256": "9afe7590b47958bdcc3ae04da139ec23d03913dfbe15ad273b0a5e131bb90902",
+        "source": "build/tests/ui-alignment-48/reference-cloud-pending.jpg"
+      },
+      "native": {
+        "url": "images/cloud-pending-native.png",
+        "sha256": "f4b528b879da4623a7b47fd6f4afd25edfebedc53ef83198334d677e226f6545",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-cloud-pending-presentation.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "cloud-error",
+      "label": "Ошибка Cloud Состояние и пояснение",
+      "game": "valorant",
+      "reference": {
+        "url": "images/cloud-error-reference.jpg",
+        "sha256": "909b6b3b99ec9401e25751862346822fb2be71036ee5e1f766046d336df5d397",
+        "source": "build/tests/ui-alignment-48/reference-cloud-error.jpg"
+      },
+      "native": {
+        "url": "images/cloud-error-native.png",
+        "sha256": "229abec41d991888d078dba93fa3a401b07fca0954309d9b08c439495fd9d385",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-cloud-error-presentation.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "local-conflict",
+      "label": "Конфликт локальных данных Защита прогресса",
+      "game": "valorant",
+      "reference": {
+        "url": "images/local-conflict-reference.jpg",
+        "sha256": "3c07506a7293f7e9ed60fef45a0cb7e279cb3d661a99daac37c3b45c8fe898c5",
+        "source": "build/tests/ui-alignment-48/reference-local-conflict.jpg"
+      },
+      "native": {
+        "url": "images/local-conflict-native.png",
+        "sha256": "ffcc1b3bc7980248dfec97ff4b12051a52894170e85a1b8a26440380534bc793",
+        "source": "build/tests/7679cf48a9ad4f5a98f7b8dec07b31e3/AIMFLASH_TESTS/7679cf48a9ad4f5a98f7b8dec07b31e3/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-local-conflict-presentation.png"
+      },
+      "receipt": "7679cf48a9ad4f5a98f7b8dec07b31e3",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "protected",
+      "label": "Защита прогресса Неизвестное не заменяется нулём",
+      "game": "valorant",
+      "reference": {
+        "url": "images/protected-reference.jpg",
+        "sha256": "7452b9e3a7e530b516f65d07bc07d33bf68dca4b645128e01f0ba874b01ad352",
+        "source": "build/tests/ui-alignment-48/reference-protected.jpg"
+      },
+      "native": {
+        "url": "images/protected-native-earlier.png",
+        "sha256": "5d1f7b52983444ed9f3b22d973ba35e63fc3512384ed58c2670b4d1b54495e6e",
+        "source": "build/tests/3cce2750eb514be6b324d3048c946199/cases/game_profile_entry_native/appdata/AIMFLASH_TESTS/3cce2750eb514be6b324d3048c946199/arena-blockout/game-entry-ru-1920-recovery.png"
+      },
+      "status": "Прежний кадр — нужна пересъёмка",
+      "note": "Историческое свидетельство. Текущее визуальное соответствие этим кадром не принято."
+    },
+    {
+      "id": "offline",
+      "label": "Без Steam Локальная тренировка доступна",
+      "game": "valorant",
+      "reference": {
+        "url": "images/offline-reference.jpg",
+        "sha256": "c93ded374261c2c27e1425a2e991de082d3d1e27229473dd0a5408405ed06c4e",
+        "source": "build/tests/ui-alignment-48/reference-offline.jpg"
+      },
+      "native": {
+        "url": "images/offline-native.png",
+        "sha256": "a0a4b29f93670219100c66f7fbc192a43c77a68a2fe4a0a59737876f6e9473d9",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-offline-presentation.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "notifications",
+      "label": "Уведомления Сохранения и важные события",
+      "game": "valorant",
+      "reference": {
+        "url": "images/notifications-reference.jpg",
+        "sha256": "49008866816511f5d40aaccd943da500f912c83267aa15e571a310fa7d7594db",
+        "source": "build/tests/ui-alignment-48/reference-notifications.jpg"
+      },
+      "native": {
+        "url": "images/notifications-native.png",
+        "sha256": "705dbf2ec2b1c849684dc238ca8e0c11a7daee16320bab804ba4a08a430328d2",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-notifications.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "news",
+      "label": "Что нового Состав большого патча и история версии",
+      "game": "valorant",
+      "reference": {
+        "url": "images/news-reference.jpg",
+        "sha256": "1c1cde86432c146f3fea1968db39fb43dca1c56e3c2685b530c353b905d50b8b",
+        "source": "build/tests/ui-alignment-48/reference-news.jpg"
+      },
+      "native": {
+        "url": "images/news-native.png",
+        "sha256": "2c2584cee1e13f9fd373199a2627de3911e39ed4792bd331f95b448b060d1430",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-news.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "about",
+      "label": "О проекте Контакты и сообщество",
+      "game": "valorant",
+      "reference": {
+        "url": "images/about-reference.jpg",
+        "sha256": "fa3ea6be18df7a0050b4a48994786a219488db141bc2d1ea4a57c9bc7ebcf588",
+        "source": "build/tests/ui-alignment-48/reference-about.jpg"
+      },
+      "native": {
+        "url": "images/about-native.png",
+        "sha256": "7af4281a0c0ed7c33f134ea4edbf470b6a5da88540519e02feaa78d5c177e7d7",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-about.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "diagnostics",
+      "label": "Диагностика Обезличенный отчёт для поддержки",
+      "game": "valorant",
+      "reference": {
+        "url": "images/diagnostics-reference.jpg",
+        "sha256": "c5c40bb186ca1123cdef1b3594da67cd25219e390b6a3df8edaef1cdd4322a5d",
+        "source": "build/tests/ui-alignment-48/reference-diagnostics.jpg"
+      },
+      "native": {
+        "url": "images/diagnostics-native.png",
+        "sha256": "cc5a60adce252e28df34d30e42bc0bab21f0b01ff7824ba164c74ef90aa96987",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-diagnostics-modal.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Реальный рендер Godot, искусственные профили. Steam SDK не вызывается. Разные числа и имена — данные фикстур, не показатели аккаунта."
+    },
+    {
+      "id": "all-states",
+      "label": "Дополнительные состояния Прежний полный каталог F8 и ошибки плейлистов",
+      "game": "valorant",
+      "reference": {
+        "url": "images/all-states-reference.jpg",
+        "sha256": "9f8301bcf7b897a640e7708fa092085eae825a5b9f22951cfed3335fc055ed84",
+        "source": "build/tests/ui-alignment-48/reference-all-states.jpg"
+      },
+      "status": "Только макет — инструмент проверки",
+      "note": "Каталог тестовых состояний не является экраном игрока."
+    },
+    {
+      "id": "cs2-flash-task",
+      "label": "CS2 · параметры флешки",
+      "game": "cs2",
+      "reference": {
+        "url": "images/cs2-flash-task-reference.jpg",
+        "sha256": "bf28d76bd5d9d99fdb187f10f37811ea163001c222c4ac911d3db5110859968d",
+        "source": "build/tests/ui-alignment-48/reference-cs2-flash-task.jpg"
+      },
+      "native": {
+        "url": "images/cs2-flash-task-native.png",
+        "sha256": "831d99ad1363d8f913dc0ea1ccf8ab5db55bae6180f1da714f259370d8cf2ba0",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-flash-task.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Дополнительная пара к 82 состояниям каталога. Настоящий UI над частным профилем; Steam SDK и реальные данные не используются."
+    },
+    {
+      "id": "cs2-flash-preview",
+      "label": "CS2 · анимированный 2D-предпросмотр",
+      "game": "cs2",
+      "reference": {
+        "url": "images/cs2-flash-preview-reference.jpg",
+        "sha256": "21c9e75d307f9539b55b8e8c159d6a98bf68716be2ae58b93a87d6bd310d962e",
+        "source": "build/tests/ui-alignment-48/reference-cs2-flash-preview.jpg"
+      },
+      "native": {
+        "url": "images/cs2-flash-preview-native.png",
+        "sha256": "ef217eaf3719d3f9b464d68407b9a5e9643adebb7fb78242f05499bd10c54049",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/cs2-flash-preview.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Дополнительная пара к 82 состояниям каталога. Настоящий UI над частным профилем; Steam SDK и реальные данные не используются."
+    },
+    {
+      "id": "converter-calculated",
+      "label": "Мышь · результат конвертера",
+      "game": "valorant",
+      "reference": {
+        "url": "images/converter-calculated-reference.jpg",
+        "sha256": "d956997e768a91d834a11fc6c193dc80eb3549740f55e057250633ebdff30397",
+        "source": "build/tests/ui-alignment-48/reference-converter-calculated.jpg"
+      },
+      "native": {
+        "url": "images/converter-calculated-native.png",
+        "sha256": "7c283f93cdf431aebf9092448a91afae6cfc064de1c85c09cb02c7bdc84ffbbc",
+        "source": "build/tests/d3aad139bcc544e9b35d2930d417e560/AIMFLASH_TESTS/d3aad139bcc544e9b35d2930d417e560/Roaming/Godot/app_userdata/AIM-FLASH Trainer/visual-reference/valorant-converter-calculated.png"
+      },
+      "receipt": "d3aad139bcc544e9b35d2930d417e560",
+      "status": "Текущая проверка",
+      "note": "Дополнительная пара к 82 состояниям каталога. Настоящий UI над частным профилем; Steam SDK и реальные данные не используются."
+    }
+  ]
+}
